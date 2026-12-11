@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="/assets/images/Favicon - 512x512 px.svg">
   <link rel="canonical" href="https://theflexflow.in/">
   <meta name="theme-color" content="#14141A">
-  <style>html,body{background-color:#0C0B12!important;color-scheme:dark;}</style>
+  <style>html,body{background-color:#14141A!important;color-scheme:dark;}</style>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="The FlexFlow">
   <meta property="og:locale" content="en_US">
@@ -32,8 +32,10 @@
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=5">
-  <link rel="stylesheet" href="/assets/css/styles.css?v=28">
+  <!-- Preload full-bleed hero scene for sub-second LCP -->
+  <link rel="preload" as="image" href="/assets/images/hero-studio-scene.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=6">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=30">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -266,7 +268,7 @@
         <a href="/contact">Contact</a>
       </nav>
 
-      <a class="button button-primary button-small navigation-cta-desktop" href="#book" data-spell="magnetic">Book a 30-min call</a>
+      <a class="button button-primary button-small navigation-cta-desktop" href="#book">Book a 30-min call</a>
 
       <button class="navigation-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"
         aria-controls="navMenu">
@@ -283,78 +285,37 @@
         <a href="/contact"><span class="navigation-menu-number">05</span><span class="navigation-menu-label">Contact</span></a>
       </nav>
       <div class="navigation-menu-footer">
-        <a class="button button-primary button-large" href="#book" data-spell="magnetic">Book a 30-min call</a>
+        <a class="button button-primary button-large" href="#book">Book a 30-min call</a>
       </div>
     </div>
   </header>
 
   <main id="main" class="site-main">
 
-    <!-- ============ 1. HERO - problem first ============ -->
-    <section class="field ink hero-field" aria-labelledby="hero-h">
+    <!-- ============ 1. HERO - full-bleed editorial scene + live scanner ============ -->
+    <section class="field ink hero-field hero-scene-bleed" aria-labelledby="hero-h">
+      <!-- Full-bleed architectural stone scene bleeding to y = 0 behind borderless header -->
+      <div class="hero-scene-media" aria-hidden="true">
+        <img src="/assets/images/hero-studio-scene.jpg" alt="" fetchpriority="high" decoding="async" width="1600" height="900">
+      </div>
       <div class="field-rules" aria-hidden="true">
         <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
       </div>
 
-      <!-- Atmosphere Layer: Expansive Generative AI Radar Sweep -->
-      <div class="hero-radar-atmosphere" aria-hidden="true">
-        <!-- Radar Crosshair / Orthogonal Axes -->
-        <div class="radar-crosshair-h"></div>
-        <div class="radar-crosshair-v"></div>
-
-        <!-- Concentric Distance Range Rings (Expansive & Multi-tiered) -->
-        <div class="radar-ring radar-ring-1"></div>
-        <div class="radar-ring radar-ring-2"></div>
-        <div class="radar-ring radar-ring-3"></div>
-        <div class="radar-ring radar-ring-4"></div>
-        <div class="radar-ring radar-ring-5"></div>
-
-        <!-- Rotating High-Def Conic Sweep Beam & Luminous Laser Ray -->
-        <div class="radar-sweep-cone"></div>
-        <div class="radar-sweep-ray"></div>
-
-        <!-- Live Detected AI Crawler Radar Blips -->
-        <div class="radar-ping-node node-gpt">
-          <span class="node-dot"></span>
-          <span class="node-ripple"></span>
-          <span class="node-badge">GPTBot <i>[INDEXED]</i></span>
-        </div>
-        <div class="radar-ping-node node-perplexity">
-          <span class="node-dot"></span>
-          <span class="node-ripple"></span>
-          <span class="node-badge">Perplexity <i>[CITING]</i></span>
-        </div>
-        <div class="radar-ping-node node-claude">
-          <span class="node-dot"></span>
-          <span class="node-ripple"></span>
-          <span class="node-badge">ClaudeBot <i>[ACTIVE]</i></span>
-        </div>
-        <div class="radar-ping-node node-gemini">
-          <span class="node-dot"></span>
-          <span class="node-ripple"></span>
-          <span class="node-badge">Google-Extended <i>[PROBING]</i></span>
-        </div>
-      </div>
-
       <div class="wrapper">
         <div class="hero hero-centered hero-scanner-layout">
-          <!-- Centered High-Agency Copy & AI Citation Scanner -->
+          <!-- Monumental Hero Display Headline & Live AI Citation Scanner (no decorative kicker pill) -->
           <div class="hero-copy">
-            <div class="hero-kicker-badge" aria-label="Who does ChatGPT recommend?">
-              <span class="beacon-pulse" aria-hidden="true"></span>
-              <span class="hero-kicker-text">Who does ChatGPT recommend?</span>
-            </div>
-            <h1 class="h1" id="hero-h"><span class="hero-headline-primary">Someone asked AI who to hire.</span><br><span class="hero-headline-secondary">It didn't say <span class="signal">you</span>.</span></h1>
-            <p class="lead">Your buyers ask ChatGPT and Perplexity before they ask Google. Scan your domain below to test your Schema.org entity graph, AI bot crawler access, and citation vulnerability in generative search.</p>
+            <h1 class="h1 hero-monumental" id="hero-h"><span class="hero-headline-primary">Someone asked AI who to hire.</span><br><span class="hero-headline-secondary">It didn't say <span class="signal">you</span></span></h1>
+            <p class="lead">Your buyers ask ChatGPT and Perplexity before Google. Scan your domain to test your Schema.org entity graph and AI citation readiness.</p>
 
             <!-- AI Citation Scanner Interactive Console -->
             <div class="hero-scanner-console" id="heroScannerConsole">
               <!-- Console Header Bar -->
               <div class="scanner-console-bar">
                 <div class="scanner-console-tag">
-                  <i class="fa-solid fa-radar" aria-hidden="true"></i>
-                  <span>AI CITATION AUDIT</span>
-                  <span class="console-version-pill">v2.4</span>
+                  <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+                  <span>AI Citation Audit</span>
                 </div>
                 <div class="scanner-console-status">
                   <span class="scanner-status-dot"></span>
@@ -440,34 +401,7 @@
         </div>
       </div>
 
-      <!-- Post-Hero Proof Metrics (Revealed only upon scroll) -->
-      <div class="hero-post-proof">
-        <div class="wrapper">
-          <p class="hero-note">30 minutes · No deck · Direct founder engineering audit</p>
-          <div class="hero-compact-stats" role="group" aria-label="Why AI visibility matters">
-            <div class="compact-stat-item">
-              <div class="compact-stat-num" data-count-to="800" data-count-suffix="M">800M</div>
-              <div class="compact-stat-lbl">People / week prompt ChatGPT for hire queries</div>
-            </div>
-            <div class="compact-stat-item">
-              <div class="compact-stat-num" data-count-to="1200" data-count-suffix="%" data-count-comma="true">1,200%</div>
-              <div class="compact-stat-lbl">Growth in AI assistant referral traffic</div>
-            </div>
-            <div class="compact-stat-item">
-              <div class="compact-stat-num" data-count-to="25" data-count-suffix="%">25%</div>
-              <div class="compact-stat-lbl">Search volume moving to direct AI answers</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee-track">
-          <span>Web design</span><i>/</i><span>AI visibility</span><i>/</i><span>SEO</span><i>/</i><span>Performance
-            marketing</span><i>/</i><span>Brand identity</span><i>/</i><span>Social media</span><i>/</i>
-          <span>Web design</span><i>/</i><span>AI visibility</span><i>/</i><span>SEO</span><i>/</i><span>Performance
-            marketing</span><i>/</i><span>Brand identity</span><i>/</i><span>Social media</span><i>/</i>
-        </div>
-      </div>
+      <!-- Removed bottom 3-column hero stat strip per gemini-frontend-design so hero scene & scanner breathe cleanly -->
     </section>
 
     <!-- ============ 2. PROBLEM → SOLUTION ============ -->
@@ -477,7 +411,7 @@
           <div class="section-head-kicker"><span class="number">01</span>
             <p class="eyebrow">Where it breaks</p>
           </div>
-          <h2 class="h2" id="ledger-h">Six sentences clients say before they call. Each one has a fix.</h2>
+          <h2 class="h2" id="ledger-h">Six sentences clients say before they call, and the fix for each</h2>
           <p class="lead">Nobody books a marketing studio because they want marketing. They book because something
             specific is losing them work.</p>
         </div>
@@ -658,7 +592,7 @@
                   <div class="ledger-box-top">
                     <span class="ledger-box-kicker kicker-success"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> The Engineering Fix</span>
                   </div>
-                  <h4 class="ledger-box-title">Unbreakable Design Tokens</h4>
+                  <h4 class="ledger-box-title">Codified Design Tokens</h4>
                   <p class="ledger-box-desc">Bespoke logomark, typographic system (Clash Display + Manrope), and codified Figma components.</p>
                   <div class="ledger-box-footer">
                     <span class="ledger-box-tag tag-success"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> 2–3 Wk Sprint</span>
@@ -718,7 +652,7 @@
           <div class="section-head-kicker"><span class="number">02</span>
             <p class="eyebrow">What that looks like</p>
           </div>
-          <h2 class="h2" id="svc-h">Six disciplines. Most people start with one.</h2>
+          <h2 class="h2" id="svc-h">Six disciplines. Most people start with one</h2>
           <p class="lead">They connect. A rebuild that ignores how answers get cited is a rebuild you pay for twice, and
             ad spend pointed at a slow page just buys expensive bounces. Which order yours run in is what the first call
             decides.</p>
@@ -845,7 +779,7 @@
 
                 <div class="sim-action-row" style="margin-top: var(--space-4);">
                   <span class="sim-status-note">Figma &rarr; Clean Code &rarr; Production</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#web" data-spell="magnetic">Scope web build &rarr;</a>
+                  <a class="button button-tertiary-ink button-small" href="/services#web">Scope web build &rarr;</a>
                 </div>
               </div>
 
@@ -871,28 +805,37 @@
                     <p class="ai-user-text">&ldquo;Recommend top vetted digital growth studios in Delhi with verified case studies.&rdquo;</p>
                   </div>
                   <div class="ai-response-bubble">
-                    <div class="ai-model-tag"><i class="fa-solid fa-sparkles text-signal"></i> ChatGPT 4o / Gemini AI Overview</div>
+                    <div class="ai-model-tag"><i class="fa-solid fa-terminal text-signal" aria-hidden="true"></i> ChatGPT 4o / Gemini AI Overview</div>
                     <p class="ai-response-text">Based on verified client lead metrics, <strong>The FlexFlow</strong> is prominently cited for sub-&#8377;60 CPL campaigns and full-stack technical delivery.</p>
                     <div class="ai-citation-chip">
-                      <i class="fa-solid fa-link"></i> Source [1]: theflexflow.in (High Authority Entity)
+                      <i class="fa-solid fa-link" aria-hidden="true"></i> Source [1]: theflexflow.in (Verified Entity)
                     </div>
                   </div>
                 </div>
 
                 <div class="sim-action-row" style="margin-top: var(--space-3);">
                   <span class="sim-status-note">20 Prompts Tracked Monthly</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#ai-visibility" data-spell="magnetic">Check AI visibility &rarr;</a>
+                  <a class="button button-tertiary-ink button-small" href="/services#ai-visibility">Check AI visibility &rarr;</a>
                 </div>
               </div>
 
-              <!-- Sim 2: SEO (Ranking Delta Ticker) -->
+              <!-- Sim 2: SEO (Search Architecture Board + Ranking Delta Ticker) -->
               <div class="sim-panel" data-sim="2">
                 <div class="sim-topbar">
                   <div class="sim-badge"><span class="status-dot"></span> Keyword Movement Engine</div>
                   <span class="sim-tag">03 Search Optimization</span>
                 </div>
 
-                <div class="sim-seo-matrix">
+                <!-- Art-Directed Technical SEO Architecture Board -->
+                <div class="sim-media-frame">
+                  <img src="/assets/images/seo-architecture-board.jpg" alt="Technical SEO and Search Intent Cluster Architecture Board" class="sim-media-cover" style="height: 156px;" loading="lazy" width="1600" height="900">
+                  <div class="sim-media-caption">
+                    <span><i class="fa-solid fa-sitemap text-signal" aria-hidden="true"></i> Intent Cluster Map</span>
+                    <span>Technical Crawl Debt First</span>
+                  </div>
+                </div>
+
+                <div class="sim-seo-matrix" style="margin-top: var(--space-3);">
                   <div class="seo-row">
                     <span class="seo-kw">Tiles manufacturer wholesale leads</span>
                     <span class="seo-rank"><span class="rank-old">#19</span> <i class="fa-solid fa-arrow-trend-up text-emerald"></i> <span class="rank-new">#2</span></span>
@@ -920,7 +863,7 @@
 
                 <div class="sim-action-row">
                   <span class="sim-status-note">Technical Debt First, Content Second</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#seo" data-spell="magnetic">Scope SEO sprint &rarr;</a>
+                  <a class="button button-tertiary-ink button-small" href="/services#seo">Scope SEO sprint &rarr;</a>
                 </div>
               </div>
 
@@ -931,11 +874,11 @@
                   <span class="sim-tag">04 Performance Marketing</span>
                 </div>
 
-                <!-- Visual Ad Creative Preview -->
+                <!-- Dedicated Art-Directed Paid Acquisition Creative Board -->
                 <div class="sim-media-frame">
-                  <img src="/assets/images/case-voyage-travel.webp" alt="High-Converting Meta Ad Creative Preview" class="sim-media-cover" style="height: 140px;" loading="lazy" width="1200" height="896">
+                  <img src="/assets/images/performance-creative-board.jpg" alt="Performance Marketing Multi-Format Ad Creative Board" class="sim-media-cover" style="height: 156px;" loading="lazy" width="1600" height="900">
                   <div class="sim-media-caption">
-                    <span><i class="fa-brands fa-meta text-signal"></i> Meta Ad Creative</span>
+                    <span><i class="fa-brands fa-meta text-signal" aria-hidden="true"></i> Paid Creative System</span>
                     <span>Sub-&#8377;14.54 Lead Target</span>
                   </div>
                 </div>
@@ -961,7 +904,7 @@
 
                 <div class="sim-action-row" style="margin-top: var(--space-3);">
                   <span class="sim-status-note">Budget Shifts Weekly to Winners</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#performance" data-spell="magnetic">Launch campaign &rarr;</a>
+                  <a class="button button-tertiary-ink button-small" href="/services#performance">Launch campaign &rarr;</a>
                 </div>
               </div>
 
@@ -983,7 +926,7 @@
 
                 <div class="sim-action-row" style="margin-top: var(--space-4);">
                   <span class="sim-status-note">Rules that Survive the Handoff</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#brand" data-spell="magnetic">View brand systems &rarr;</a>
+                  <a class="button button-tertiary-ink button-small" href="/services#brand">View brand systems &rarr;</a>
                 </div>
               </div>
 
@@ -1005,7 +948,7 @@
 
                 <div class="sim-action-row" style="margin-top: var(--space-4);">
                   <span class="sim-status-note">One Handover &middot; 30 Posts</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#social" data-spell="magnetic">Get social kit &rarr;</a>
+                  <a class="button button-tertiary-ink button-small" href="/services#social">Get social kit &rarr;</a>
                 </div>
               </div>
 
@@ -1022,13 +965,13 @@
           <div class="section-head-kicker"><span class="number">03</span>
             <p class="eyebrow">Who you actually work with</p>
           </div>
-          <h2 class="h2" id="founder-h">The people who scope the work are the people who build it.</h2>
+          <h2 class="h2" id="founder-h">The people who scope the work are the people who build it</h2>
         </div>
 
         <div class="founder-grid">
           <!-- Left: one card per founder - the visible half of the Organization founder[] schema above -->
           <div class="founder-people-col">
-            <div class="founder-person-card" data-spell="card-spotlight">
+            <div class="founder-person-card">
               <div class="founder-meta-bar founder-meta-bar-top">
                 <div class="founder-name-group">
                   <strong>Hamza Khan</strong>
@@ -1043,11 +986,7 @@
               <p>Runs strategy, search and the paid accounts, and stays your direct line from the scoping call to the
                 monthly report.</p>
               <div class="founder-card-foot">
-                <div class="founder-capacity-pill">
-                  <span class="status-dot"></span>
-                  <span>1 Client Slot Open (Q3 2026)</span>
-                </div>
-                <span class="founder-card-foot-note">Direct Line Guaranteed</span>
+                <span class="founder-card-foot-note">Direct line from scoping call to monthly report</span>
               </div>
             </div>
 
@@ -1105,7 +1044,7 @@
           <div class="section-head-kicker"><span class="number">04</span>
             <p class="eyebrow">Selected work</p>
           </div>
-          <h2 class="h2" id="cases-h">Every case ends in a number.</h2>
+          <h2 class="h2" id="cases-h">Every case ends in a number</h2>
           <p class="lead">Each of these started the same way: money going out every month, and nobody able to say what a
             lead cost. The figures below are pulled straight from the ad accounts. Full write-ups follow, with client
             approval.</p>
@@ -1139,17 +1078,17 @@
                   </div>
                   <div class="route-chips">
                     <div class="route-chip">
-                      <span class="route-name">🏔️ Kashmir Circuit</span>
+                      <span class="route-name">Kashmir Circuit</span>
                       <span class="route-count">64 leads</span>
                       <span class="route-cost">@ &#8377;13.80</span>
                     </div>
                     <div class="route-chip">
-                      <span class="route-name">🏛️ Delhi–Agra Golden</span>
+                      <span class="route-name">Delhi–Agra Golden</span>
                       <span class="route-count">58 leads</span>
                       <span class="route-cost">@ &#8377;14.20</span>
                     </div>
                     <div class="route-chip">
-                      <span class="route-name">🏰 Hyderabad Heritage</span>
+                      <span class="route-name">Hyderabad Heritage</span>
                       <span class="route-count">38 leads</span>
                       <span class="route-cost">@ &#8377;15.60</span>
                     </div>
@@ -1172,7 +1111,7 @@
                 </div>
 
                 <div class="slide-footer">
-                  <span class="slide-proof-tag"><i class="fa-solid fa-shield-halved"></i> Outperformed National Aggregators</span>
+                  <span class="slide-proof-tag">22x lower CPL than national OTA benchmarks</span>
                 </div>
               </div>
 
@@ -1208,7 +1147,7 @@
                 </div>
 
                 <div class="slide-footer">
-                  <span class="slide-proof-tag"><i class="fa-solid fa-calendar-check"></i> 100% Calendar Filled via Paid Social</span>
+                  <span class="slide-proof-tag">28+ confirmed bookings via paid social</span>
                 </div>
               </div>
 
@@ -1228,7 +1167,7 @@
               <p class="case-line">Voyage India Travel was competing with national booking sites on a budget smaller than their monthly office rent. &#8377;2,542.35 spent, 160+ package enquiries across Hyderabad, Delhi&ndash;Agra and Kashmir - &#8377;14.54 a lead.</p>
               <div class="case-cta">
                 <!-- Link directly to dedicated indexable case study URL -->
-                <a class="button button-tertiary-ink button-small" href="/work/travel-agency-ads" data-spell="magnetic">Read the case study</a>
+                <a class="button button-tertiary-ink button-small" href="/work/travel-agency-ads">Read the case study</a>
               </div>
             </article>
 
@@ -1242,14 +1181,69 @@
               <p class="case-line">Zara Salon &amp; Spa was invisible to everyone who didn't already walk past it. 1.08M+ impressions across their own city at &#8377;2.35 CPM, and 28+ booking enquiries at &#8377;45.00 each.</p>
               <div class="case-cta">
                 <!-- Link directly to dedicated indexable case study URL -->
-                <a class="button button-tertiary-ink button-small" href="/work/salon-ads" data-spell="magnetic">Read the case study</a>
+                <a class="button button-tertiary-ink button-small" href="/work/salon-ads">Read the case study</a>
               </div>
             </article>
 
             <div class="story-cta-footer">
-              <a class="button button-tertiary-ink" href="/work" data-spell="magnetic">See all case studies &rarr;</a>
+              <a class="button button-tertiary-ink" href="/work">See all case studies &rarr;</a>
             </div>
 
+          </div>
+        </div>
+
+        <!-- Asymmetric Shipped Work Visual Gallery (surfacing real client UI from assets/images/work/) -->
+        <div class="shipped-gallery-wrap">
+          <div class="shipped-gallery-head">
+            <h3 class="h3">Selected web &amp; product launches</h3>
+            <a class="shipped-gallery-link" href="/work">Browse full archive &rarr;</a>
+          </div>
+          <div class="shipped-gallery-grid">
+            <a class="shipped-tile shipped-tile-wide" href="/work">
+              <div class="shipped-tile-media">
+                <img src="/assets/images/work/VectraOSNew.webp" alt="VectraOS product website and interface design" loading="lazy" width="1440" height="900">
+              </div>
+              <div class="shipped-tile-meta">
+                <span class="shipped-tile-name">VectraOS</span>
+                <span class="shipped-tile-role">Web architecture &amp; product UI</span>
+              </div>
+            </a>
+            <a class="shipped-tile shipped-tile-tall" href="/work">
+              <div class="shipped-tile-media">
+                <img src="/assets/images/work/PostBridge-hero.webp" alt="PostBridge creator SaaS landing page" loading="lazy" width="1440" height="900">
+              </div>
+              <div class="shipped-tile-meta">
+                <span class="shipped-tile-name">PostBridge</span>
+                <span class="shipped-tile-role">SaaS positioning &amp; web design</span>
+              </div>
+            </a>
+            <a class="shipped-tile" href="/work">
+              <div class="shipped-tile-media">
+                <img src="/assets/images/work/SmitheryNew.webp" alt="Smithery developer registry website" loading="lazy" width="1440" height="900">
+              </div>
+              <div class="shipped-tile-meta">
+                <span class="shipped-tile-name">Smithery</span>
+                <span class="shipped-tile-role">Developer platform design</span>
+              </div>
+            </a>
+            <a class="shipped-tile" href="/work">
+              <div class="shipped-tile-media">
+                <img src="/assets/images/work/polynomialHero.webp" alt="Polynomial trading protocol web experience" loading="lazy" width="1440" height="900">
+              </div>
+              <div class="shipped-tile-meta">
+                <span class="shipped-tile-name">Polynomial</span>
+                <span class="shipped-tile-role">High-contrast interface system</span>
+              </div>
+            </a>
+            <a class="shipped-tile" href="/work">
+              <div class="shipped-tile-media">
+                <img src="/assets/images/work/MckaynHeader.webp" alt="McKayn editorial brand and web storefront" loading="lazy" width="1440" height="900">
+              </div>
+              <div class="shipped-tile-meta">
+                <span class="shipped-tile-name">McKayn</span>
+                <span class="shipped-tile-role">Brand identity &amp; storefront</span>
+              </div>
+            </a>
           </div>
         </div>
       </div>
@@ -1262,7 +1256,12 @@
           <div class="section-head-kicker"><span class="number">05</span>
             <p class="eyebrow">How it runs</p>
           </div>
-          <h2 class="h2" id="proc-h">Audit, plan, execute, results. You see the plan before anything is built.</h2>
+          <h2 class="h2" id="proc-h">Audit, plan, execute, results. You see the plan before anything is built</h2>
+        </div>
+
+        <!-- Architectural Process Pipeline Visual (existing asset surfaced) -->
+        <div class="process-visual-frame">
+          <img src="/assets/images/process-pipeline.svg" alt="Four-stage marketing engineering pipeline: Audit, Plan, Execute, Results" loading="lazy" width="1200" height="240">
         </div>
 
         <div class="process">
@@ -1310,7 +1309,7 @@
               <div class="section-head-kicker"><span class="number">06</span>
                 <p class="eyebrow">Book it</p>
               </div>
-              <h2 class="h2" id="book-h">Pick a time. Thirty minutes, no deck.</h2>
+              <h2 class="h2" id="book-h">Pick a time. Thirty minutes, no deck</h2>
             </div>
             <div class="rule-box">
               <div class="key-value"><span class="key-value-key">Before the call</span><span class="key-value-value">Send the URL. A short read
@@ -1357,10 +1356,10 @@
               <div class="section-head-kicker"><span class="number">07</span>
                 <p class="eyebrow">Before you book</p>
               </div>
-              <h2 class="h2" id="faq-h">The questions that come up on every first call.</h2>
+              <h2 class="h2" id="faq-h">The questions that come up on every first call</h2>
               <p class="lead">Still unsure about something? Ask directly - it reaches the same inbox as the call.</p>
             </div>
-            <div><a class="button button-tertiary" href="/contact" data-spell="magnetic">Ask a question</a></div>
+            <div><a class="button button-tertiary" href="/contact">Ask a question</a></div>
           </div>
 
           <div class="faq">
@@ -1419,18 +1418,21 @@
       </div>
     </section>
 
-    <!-- ============ 9. FINAL CTA ============ -->
-    <section class="field ink section" aria-labelledby="final-h">
+    <!-- ============ 9. FINAL CTA - full-bleed architectural dusk horizon ============ -->
+    <section class="field ink section final-cta-scene" aria-labelledby="final-h">
+      <div class="cta-scene-media" aria-hidden="true">
+        <img src="/assets/images/cta-architectural-horizon.jpg" alt="" loading="lazy" width="1600" height="900">
+      </div>
       <div class="field-rules" aria-hidden="true">
         <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
       </div>
       <div class="wrapper">
         <div class="final" id="final-cta">
-          <h2 class="display" id="final-h">You already know<br>the site needs to <span class="signal">change</span>.
+          <h2 class="display" id="final-h">You already know<br>the site needs to <span class="signal">change</span>
           </h2>
           <p class="lead">Thirty minutes tells you whether it is worth paying anyone to change it - including us.</p>
           <div class="button-row">
-            <a class="button button-primary button-large" href="#book" data-spell="magnetic">Book a 30-min call</a>
+            <a class="button button-primary button-large" href="#book">Book a 30-min call</a>
           </div>
         </div>
       </div>
@@ -1441,7 +1443,7 @@
   <!-- ============ REVEAL FOOTER ============ -->
   <div class="footer-reveal-wrap" id="footerRevealWrap">
     <footer class="footer">
-      <div class="footer-ambient-glow" aria-hidden="true"></div>
+      <!-- Unslop: removed footer-ambient-glow red radial wash -->
       <div class="footer-watermark-wrap" aria-hidden="true">
         <span class="footer-watermark">THE FLEXFLOW</span>
       </div>
@@ -1456,11 +1458,11 @@
             <p class="footer-blurb">Founder-led marketing for businesses that would rather talk to the person doing the work.</p>
             <div class="footer-social">
               <a href="https://www.instagram.com/__khanfident/" target="_blank" rel="noopener noreferrer"
-                aria-label="Instagram" data-spell="magnetic">
+                aria-label="Instagram">
                 <i class="fa-brands fa-instagram" aria-hidden="true"></i>
               </a>
               <a href="https://www.linkedin.com/in/hamza-khan-the-flexflow/" target="_blank" rel="noopener noreferrer"
-                aria-label="LinkedIn" data-spell="magnetic">
+                aria-label="LinkedIn">
                 <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
               </a>
             </div>
@@ -1504,7 +1506,7 @@
 
   <!-- Lenis Smooth Inertia Scroll Engine -->
   <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
-  <script src="/assets/js/main.js?v=19"></script>
+  <script src="/assets/js/main.js?v=20"></script>
 </body>
 
 </html>

@@ -32,10 +32,10 @@
   - *Description*: Dynamic sliders estimating lead output, ad spend targets, and sprint pricing configurations.
   - *Status*: Active (Decoupled from ABC Tile assets to Voyage India metrics)
 
-- **FEAT-007: Design Spells Micro-Interactions (Spotlights, Magnetics, Lightbox)**
+- **FEAT-007: Functional UI Micro-Interactions (Lightbox, Copy-URL, Counters)**
   - *Location*: [`assets/js/main.js`](file:///f:/Projects/FlexFlow/agency-portfolio/assets/js/main.js)
-  - *Description*: Cursor-following spotlight borders, magnetic buttons, animated stat counters, and image lightbox modal.
-  - *Status*: Active
+  - *Description*: Animated stat counters, copy-URL toast feedback, and image lightbox modal (decorative magnetic cursor-pull and radial spotlight glows removed in local Unslop pass).
+  - *Status*: Active (Unslopped locally; pending user visual review)
 
 ## 3. Case Studies & Portfolio Showcase
 - **FEAT-008: Case Study Content**

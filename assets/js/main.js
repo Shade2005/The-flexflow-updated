@@ -248,81 +248,12 @@ initStack();
    DESIGN SPELLS INTERACTION CONTROLLERS
    ============================================================ */
 
-/* Design Spell: Magnetic Controls */
-function initMagnetics() {
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var hasHover = window.matchMedia('(hover: hover)').matches;
-  if (reduceMotion || !hasHover) return;
-
-  var magnetics = document.querySelectorAll('[data-spell="magnetic"]:not([data-magnetic-bound])');
-  magnetics.forEach(function (btn) {
-    btn.dataset.magneticBound = 'true';
-    var bound = null;
-    var strength = 0.28;
-
-    btn.addEventListener('mouseenter', function () {
-      bound = btn.getBoundingClientRect();
-    });
-
-    btn.addEventListener('mousemove', function (e) {
-      if (!bound) bound = btn.getBoundingClientRect();
-      var x = e.clientX - bound.left - bound.width / 2;
-      var y = e.clientY - bound.top - bound.height / 2;
-      btn.style.transform = 'translate(' + (x * strength).toFixed(2) + 'px, ' + (y * strength).toFixed(2) + 'px)';
-    });
-
-    btn.addEventListener('mouseleave', function () {
-      btn.style.transform = '';
-      bound = null;
-    });
-  });
-}
-initMagnetics();
-
-/* Design Spell: Atmospheric Field Spotlight */
-function initFieldSpotlights() {
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var hasHover = window.matchMedia('(hover: hover)').matches;
-  if (reduceMotion || !hasHover) return;
-
-  var fields = document.querySelectorAll('.field.ink:not([data-spotlight-bound])');
-  fields.forEach(function (field) {
-    field.dataset.spotlightBound = 'true';
-    field.addEventListener('mousemove', function (e) {
-      var rect = field.getBoundingClientRect();
-      var x = e.clientX - rect.left;
-      var y = e.clientY - rect.top;
-      field.style.setProperty('--spotlight-x', x + 'px');
-      field.style.setProperty('--spotlight-y', y + 'px');
-      field.style.setProperty('--spotlight-opacity', '1');
-    }, { passive: true });
-
-    field.addEventListener('mouseleave', function () {
-      field.style.setProperty('--spotlight-opacity', '0');
-    });
-  });
-}
-initFieldSpotlights();
-
-/* Design Spell: Interactive Card Spotlight */
-function initCardSpotlights() {
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var hasHover = window.matchMedia('(hover: hover)').matches;
-  if (reduceMotion || !hasHover) return;
-
-  var cards = document.querySelectorAll('.ledger-card:not([data-card-bound]), [data-spell="card-spotlight"]:not([data-card-bound])');
-  cards.forEach(function (card) {
-    card.dataset.cardBound = 'true';
-    card.addEventListener('mousemove', function (e) {
-      var rect = card.getBoundingClientRect();
-      var x = e.clientX - rect.left;
-      var y = e.clientY - rect.top;
-      card.style.setProperty('--mouse-x', x + 'px');
-      card.style.setProperty('--mouse-y', y + 'px');
-    }, { passive: true });
-  });
-}
-initCardSpotlights();
+/* Unslop Pass 9: Decorative magnetic cursor-pull and radial spotlight glows disabled
+   to keep chrome quiet and eliminate continuous mousemove getBoundingClientRect() work.
+   Functions remain as no-ops so SPA rehydration hooks stay safe. */
+function initMagnetics() { /* disabled in unslop pass */ }
+function initFieldSpotlights() { /* disabled in unslop pass */ }
+function initCardSpotlights() { /* disabled in unslop pass */ }
 
 /* Wispr Flow Style Case Showcase Controller */
 function initCaseShowcase() {
@@ -460,21 +391,7 @@ function initDisciplineShowcase() {
   };
 
   items.forEach(function (item, i) {
-    // Spell 1: Mouse-tracking spotlight on discipline rows
-    item.addEventListener('mousemove', function (e) {
-      if (reduceMotion) return;
-      var rect = item.getBoundingClientRect();
-      var x = e.clientX - rect.left;
-      var y = e.clientY - rect.top;
-      item.style.setProperty('--spotlight-x', x + 'px');
-      item.style.setProperty('--spotlight-y', y + 'px');
-      item.style.setProperty('--spotlight-opacity', '1');
-    }, { passive: true });
-
-    item.addEventListener('mouseleave', function () {
-      item.style.setProperty('--spotlight-opacity', '0');
-    });
-
+    /* Unslop Pass 9: removed mousemove radial spotlight on discipline rows; keep clean hover/click/keyboard selection */
     item.addEventListener('mouseenter', function () {
       selectDiscipline(i);
     });
@@ -501,16 +418,7 @@ function initDisciplineShowcase() {
     });
   });
 
-  // Spell 3: Terminal Atmospheric Spotlight
-  if (terminal && !reduceMotion) {
-    terminal.addEventListener('mousemove', function (e) {
-      var rect = terminal.getBoundingClientRect();
-      var x = e.clientX - rect.left;
-      var y = e.clientY - rect.top;
-      terminal.style.setProperty('--term-mouse-x', x + 'px');
-      terminal.style.setProperty('--term-mouse-y', y + 'px');
-    }, { passive: true });
-  }
+  /* Unslop Pass 9: removed mousemove radial spotlight on inspector terminal */
 
   // Spell 5: Sim 1 AI Citation Chip Probe
   var citationChip = showcase.querySelector('.ai-citation-chip');
