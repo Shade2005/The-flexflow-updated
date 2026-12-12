@@ -9215,6 +9215,38 @@ body:has(.hero-scene-bleed) .navigation:not(.is-scrolled) {
   z-index: 2;
 }
 
+/* Editorial Founder Portraits inside .founder-person-card */
+.founder-identity {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.founder-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center top;
+  border: 1px solid var(--ink-200);
+  background: #E5E2DC;
+  flex-shrink: 0;
+  display: block;
+}
+
+/* Frame Hamza's original vertical portrait cleanly on his face and shoulders */
+.founder-avatar-hamza {
+  object-position: 48% 26%;
+}
+
+@media (max-width: 640px) {
+  .founder-avatar {
+    width: 64px;
+    height: 64px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .shipped-tile-media img {
     transition: none;
