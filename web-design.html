@@ -90,14 +90,14 @@
         <span>The FlexFlow</span>
       </a>
       <nav class="navigation-links" aria-label="Primary">
-        <a href="/#about">About</a>
+        <a href="/about">About</a>
         <a href="/services" aria-current="page">Services</a>
         <a href="/work">Case Studies</a>
         <a href="/blog">Blog</a>
         <a href="/contact">Contact</a>
       </nav>
 
-      <a class="button button-primary button-small navigation-cta-desktop" href="/contact?service=web">Book a 30-min call</a>
+      <a class="button button-primary button-small navigation-cta-desktop" href="/contact">Book a 30-min call</a>
 
       <button class="navigation-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"
         aria-controls="navMenu">
@@ -107,14 +107,14 @@
 
     <div class="navigation-menu" id="navMenu" aria-hidden="true">
       <nav class="navigation-menu-links" aria-label="Primary, mobile">
-        <a href="/#about"><span class="navigation-menu-number">01</span><span class="navigation-menu-label">About</span></a>
+        <a href="/about"><span class="navigation-menu-number">01</span><span class="navigation-menu-label">About</span></a>
         <a href="/services" aria-current="page"><span class="navigation-menu-number">02</span><span class="navigation-menu-label">Services</span></a>
         <a href="/work"><span class="navigation-menu-number">03</span><span class="navigation-menu-label">Case Studies</span></a>
         <a href="/blog"><span class="navigation-menu-number">04</span><span class="navigation-menu-label">Blog</span></a>
         <a href="/contact"><span class="navigation-menu-number">05</span><span class="navigation-menu-label">Contact</span></a>
       </nav>
       <div class="navigation-menu-footer">
-        <a class="button button-primary button-large" href="/contact?service=web">Book a 30-min call</a>
+        <a class="button button-primary button-large" href="/contact">Book a 30-min call</a>
       </div>
     </div>
   </header>
@@ -374,7 +374,7 @@
               <p class="ownership-desc">You receive full ownership of the GitHub repository, hosting credentials, and Figma files upon launch. No proprietary software lock-in.</p>
             </div>
           </div>
-          <a class="button button-primary" href="/contact?service=web">Scope Web Build Sprint &rarr;</a>
+          <a class="button button-primary" href="/contact">Scope Web Build Sprint &rarr;</a>
         </div>
       </div>
     </section>
@@ -390,8 +390,10 @@
           <h2 class="display" id="cta-h">Ready to rebuild a site that loads in <span class="signal">sub-0.4 seconds</span>?</h2>
           <p class="lead">Book a 30-minute scoping call. Bring the site you have right now. We'll analyze its architecture, Lighthouse score, and schema gaps live on the call.</p>
           <div class="button-row">
-            <a class="button button-primary button-large" href="/contact?service=web">Book a 30-min call</a>
-            <a class="button button-tertiary button-large" href="/services">Explore All Services</a>
+            <a class="button button-primary button-large" href="/contact">Book a 30-min call</a>
+            <!-- Pareto SEO: Contextual internal links from Web Design service page to LCP architecture guide & case studies -->
+            <a class="button button-tertiary button-large" href="/blog/sub-second-lcp-portfolio-architecture">Read: Sub-Second LCP Architecture</a>
+            <a class="button button-tertiary button-large" href="/work">View Web Case Studies</a>
           </div>
         </div>
       </div>
@@ -429,7 +431,7 @@
           <div class="footer-column">
             <span>Navigation</span>
             <a href="/">Home</a>
-            <a href="/#about">About</a>
+            <a href="/about">About</a>
             <a href="/services" aria-current="page">Services</a>
             <a href="/work">Case Studies</a>
             <a href="/blog">Blog</a>

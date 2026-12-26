@@ -729,7 +729,8 @@ function initSprintPlanner() {
       if (durationDisplay) durationDisplay.textContent = 'Custom';
       if (delivDisplay) delivDisplay.textContent = '0 Items';
       if (fitDisplay) fitDisplay.textContent = 'Diagnostic';
-      if (bookBtn) bookBtn.setAttribute('href', '/contact?scope=Custom');
+      // Pareto SEO: Use clean /contact URL to prevent crawlable duplicate parameterized URLs
+      if (bookBtn) bookBtn.setAttribute('href', '/contact');
       return;
     }
 
@@ -756,8 +757,8 @@ function initSprintPlanner() {
     }
 
     if (bookBtn) {
-      var scopeQuery = encodeURIComponent(selectedKeys.join(', '));
-      bookBtn.setAttribute('href', '/contact?scope=' + scopeQuery);
+      // Pareto SEO: Link to canonical /contact URL instead of unconsumed ?scope= query params
+      bookBtn.setAttribute('href', '/contact');
     }
   };
 

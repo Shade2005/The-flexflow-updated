@@ -28,6 +28,11 @@ flowchart TD
     AI_CRAWL --> AI_PAGES["Lands on /about, /work/*, or /blog/geo-* Answer Passage"]
     AI_PAGES --> BOOK_CALL
 
+    %% Journey 5: Commercial Service to Proof & Canonical Booking (Pareto SEO)
+    DISCOVER -->|Searches Commercial Keyword| SVC_PAGE["Lands on /seo, /ai-visibility, /web-design, or /performance-marketing"]
+    SVC_PAGE -->|Contextual Internal Links| PROOF_BLOG["Inspects Matching Case Study (/work/*) or Technical Guide (/blog/*)"]
+    PROOF_BLOG -->|Canonical /contact CTA| BOOK_CALL
+
     %% Conversion Endpoints
     BOOK_CALL --> CONFIRMATION(["Confirmed Client Intro Call"])
 ```

@@ -23,6 +23,7 @@ flowchart TD
 
     subgraph GEOInfra["AI Search & Indexing Pipeline"]
         GEO["FEAT-012: OAI-SearchBot, IndexNow, Schema & llms.txt"]
+        PARETO["FEAT-013: Pareto 20/80 SEO & WebP LCP Optimization"]
     end
 
     subgraph ShowcaseComponents["Showcase & Interactive Modules"]
@@ -44,6 +45,8 @@ flowchart TD
     GEO -.->|Indexes & Exposes Clean Entities| ABOUT
     GEO -.->|Indexes & Exposes Clean Entities| WORK
     GEO -.->|Indexes & Exposes Clean Entities| BLOG
+    PARETO -.->|Tightens Titles, Clean /contact & /about Links, WebP LCP| HOME
+    PARETO -.->|Contextual Proof & Guide Links| SERVICE_PAGES
 
     HOME --> SHOWCASE
     HOME --> HERO_SCAN
@@ -65,3 +68,4 @@ flowchart TD
 | **FEAT-009** | Work Portfolio Grid | Updated | 2026-11-13 | Removed `#abc-tile-ads` card; Voyage India promoted to lead performance case study. |
 | **FEAT-011** | Blog Hub & GEO Content Cluster | Updated | 2026-11-20 | Published 3 passage-optimized GEO/Entity/LCP articles, updated `Blog` JSON-LD, and added `noindex` to `blog/template.html`. |
 | **FEAT-012** | GEO/AEO Crawler, IndexNow & Entity Architecture | Active | 2026-11-20 | Added `OAI-SearchBot`/`Perplexity-User`/`Bingbot` rules, IndexNow key & script, standalone `/about`, `/work/travel-agency-ads`, `/work/salon-ads`, repaired `index.html`/`work.html` JSON-LD, fixed canonicals & OG images, synced `llms.txt`/`llms-full.txt`/`sitemap.xml`, and added `docs/offsite-geo-checklist.md`. |
+| **FEAT-013** | Pareto 20/80 Technical & On-Page SEO Sprint | Active | 2026-12-26 | Tightened all 20 `<title>` tags under 58 chars with commercial keywords; aligned `/` & `/services` headings; eliminated 40 dead `/contact?...` links and JS query builders; fixed 43 `/#about` links to `/about`; added contextual service → case study/blog links; converted 6 oversized JPEGs (2,996 KB) to WebP (193 KB, -93.6%). |
