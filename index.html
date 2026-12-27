@@ -36,7 +36,7 @@
   <!-- Preload compressed WebP hero scene (33 KB vs 548 KB JPEG) for sub-second LCP -->
   <link rel="preload" as="image" type="image/webp" href="/assets/images/hero-studio-scene.webp" fetchpriority="high">
   <link rel="stylesheet" href="/assets/css/tokens.css?v=6">
-  <link rel="stylesheet" href="/assets/css/styles.css?v=31">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=34">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -408,252 +408,11 @@
       <!-- Removed bottom 3-column hero stat strip per gemini-frontend-design so hero scene & scanner breathe cleanly -->
     </section>
 
-    <!-- ============ 2. PROBLEM → SOLUTION ============ -->
-    <section class="section light section-ledger" aria-labelledby="ledger-h">
+    <!-- ============ 2. SERVICES OVERVIEW ============ -->
+    <section class="section light" aria-labelledby="svc-h">
       <div class="wrapper">
         <div class="section-head">
           <div class="section-head-kicker"><span class="number">01</span>
-            <p class="eyebrow">Where it breaks</p>
-          </div>
-          <h2 class="h2" id="ledger-h">Six sentences clients say before they call, and the fix for each</h2>
-          <p class="lead">Nobody books a marketing studio because they want marketing. They book because something
-            specific is losing them work.</p>
-        </div>
-
-        <div class="ledger-stack" id="ledgerStack">
-          <!-- Card 0: Web Design -->
-          <article class="ledger-card" style="--card-index: 0;">
-            <div>
-              <p class="said">&ldquo;Our site looks like it was built in 2016 - and loads like it.&rdquo;</p>
-              <div class="fix-label" style="margin-top: var(--space-4);"><span class="fix-service">Web design</span></div>
-            </div>
-            <div class="fix">
-              <div class="ledger-visual-split">
-                <div class="ledger-before-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-danger"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> The Bottleneck</span>
-                  </div>
-                  <h4 class="ledger-box-title">Template Bloat &amp; 4.8s Load</h4>
-                  <p class="ledger-box-desc">18 unmaintained plugins, heavy layout shifts, and mobile abandonment before the first fold renders.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-danger"><i class="fa-solid fa-xmark" aria-hidden="true"></i> High Bounce Rate</span>
-                  </div>
-                </div>
-
-                <div class="ledger-transition-arrow" aria-hidden="true">
-                  <i class="fa-solid fa-arrow-right"></i>
-                </div>
-
-                <div class="ledger-after-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-success"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> The Engineering Fix</span>
-                  </div>
-                  <h4 class="ledger-box-title">Sub-Second Static DOM</h4>
-                  <p class="ledger-box-desc">Hand-crafted semantic DOM, 99+ Lighthouse performance score, and instant edge CDN distribution.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-success"><i class="fa-solid fa-bolt" aria-hidden="true"></i> 4-Week Sprint</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 1: AI Visibility -->
-          <article class="ledger-card" style="--card-index: 1;">
-            <div>
-              <p class="said">&ldquo;ChatGPT recommends our competitor when someone asks for us.&rdquo;</p>
-              <div class="fix-label" style="margin-top: var(--space-4);"><span class="fix-service">AI visibility &middot; GEO / AEO</span></div>
-            </div>
-            <div class="fix">
-              <div class="ledger-visual-split">
-                <div class="ledger-before-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-danger"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> The Bottleneck</span>
-                  </div>
-                  <h4 class="ledger-box-title">Zero Schema Entity Graph</h4>
-                  <p class="ledger-box-desc">Unstructured data: LLMs hallucinate or cite competitor aggregators instead of your verified domain.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-danger"><i class="fa-solid fa-xmark" aria-hidden="true"></i> Missing from AI Citations</span>
-                  </div>
-                </div>
-
-                <div class="ledger-transition-arrow" aria-hidden="true">
-                  <i class="fa-solid fa-arrow-right"></i>
-                </div>
-
-                <div class="ledger-after-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-success"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> The Engineering Fix</span>
-                  </div>
-                  <h4 class="ledger-box-title">Entity Graph &amp; Token Mapping</h4>
-                  <p class="ledger-box-desc">Schema.org semantic graphs, structured answer blocks, and direct crawler tokenization feeds.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-success"><i class="fa-solid fa-quote-left" aria-hidden="true"></i> 20 Prompts Tracked</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 2: SEO -->
-          <article class="ledger-card" style="--card-index: 2;">
-            <div>
-              <p class="said">&ldquo;We rank on page two for the one thing we actually sell.&rdquo;</p>
-              <div class="fix-label" style="margin-top: var(--space-4);"><span class="fix-service">Search Engine Optimization</span></div>
-            </div>
-            <div class="fix">
-              <div class="ledger-visual-split">
-                <div class="ledger-before-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-danger"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> The Bottleneck</span>
-                  </div>
-                  <h4 class="ledger-box-title">Vanity Retainers &amp; Crawl Debt</h4>
-                  <p class="ledger-box-desc">Agencies writing generic blog fluff while commercial high-intent buyer keywords sit stuck on page 3.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-danger"><i class="fa-solid fa-xmark" aria-hidden="true"></i> High Traffic, Zero Leads</span>
-                  </div>
-                </div>
-
-                <div class="ledger-transition-arrow" aria-hidden="true">
-                  <i class="fa-solid fa-arrow-right"></i>
-                </div>
-
-                <div class="ledger-after-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-success"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> The Engineering Fix</span>
-                  </div>
-                  <h4 class="ledger-box-title">Commercial Intent Clusters</h4>
-                  <p class="ledger-box-desc">Technical crawl debt eliminated first, followed by buyer keyword hubs mapped to conversion paths.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-success"><i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i> Named Keyword Delta</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 3: Performance Marketing -->
-          <article class="ledger-card" style="--card-index: 3;">
-            <div>
-              <p class="said">&ldquo;We spend on ads every month and can't tell you what a lead costs.&rdquo;</p>
-              <div class="fix-label" style="margin-top: var(--space-4);"><span class="fix-service">Performance marketing</span></div>
-            </div>
-            <div class="fix">
-              <div class="ledger-visual-split">
-                <div class="ledger-before-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-danger"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> The Bottleneck</span>
-                  </div>
-                  <h4 class="ledger-box-title">Unmeasured Ad Spend</h4>
-                  <p class="ledger-box-desc">Unbudgeted impressions, unverified lead forms, and agency quarterly excuses instead of cash ROI.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-danger"><i class="fa-solid fa-xmark" aria-hidden="true"></i> Unverified Lead Quality</span>
-                  </div>
-                </div>
-
-                <div class="ledger-transition-arrow" aria-hidden="true">
-                  <i class="fa-solid fa-arrow-right"></i>
-                </div>
-
-                <div class="ledger-after-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-success"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> The Engineering Fix</span>
-                  </div>
-                  <h4 class="ledger-box-title">Target CPL &amp; Direct CRM Sync</h4>
-                  <p class="ledger-box-desc">Locked Cost-Per-Qualified-Lead target, weekly budget shifting to winners, and automated CRM triage.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-success"><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Live in 7 Days</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 4: Brand Identity -->
-          <article class="ledger-card" style="--card-index: 4;">
-            <div>
-              <p class="said">&ldquo;Every deck, invoice and post looks like a different company.&rdquo;</p>
-              <div class="fix-label" style="margin-top: var(--space-4);"><span class="fix-service">Brand identity</span></div>
-            </div>
-            <div class="fix">
-              <div class="ledger-visual-split">
-                <div class="ledger-before-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-danger"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> The Bottleneck</span>
-                  </div>
-                  <h4 class="ledger-box-title">Fragmented Brand Assets</h4>
-                  <p class="ledger-box-desc">Fractured typography, inconsistent color palettes, and assets nobody on the internal team knows how to use.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-danger"><i class="fa-solid fa-xmark" aria-hidden="true"></i> Brand Dilution</span>
-                  </div>
-                </div>
-
-                <div class="ledger-transition-arrow" aria-hidden="true">
-                  <i class="fa-solid fa-arrow-right"></i>
-                </div>
-
-                <div class="ledger-after-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-success"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> The Engineering Fix</span>
-                  </div>
-                  <h4 class="ledger-box-title">Codified Design Tokens</h4>
-                  <p class="ledger-box-desc">Bespoke logomark, typographic system (Clash Display + Manrope), and codified Figma components.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-success"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> 2–3 Wk Sprint</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 5: Social Media -->
-          <article class="ledger-card" style="--card-index: 5;">
-            <div>
-              <p class="said">&ldquo;We post when someone remembers to, and it shows.&rdquo;</p>
-              <div class="fix-label" style="margin-top: var(--space-4);"><span class="fix-service">Social media management</span></div>
-            </div>
-            <div class="fix">
-              <div class="ledger-visual-split">
-                <div class="ledger-before-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-danger"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> The Bottleneck</span>
-                  </div>
-                  <h4 class="ledger-box-title">Ad-Hoc Inconsistent Cadence</h4>
-                  <p class="ledger-box-desc">Zero scheduling consistency, amateur ad-hoc graphics, and dependent on occasional free afternoons.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-danger"><i class="fa-solid fa-xmark" aria-hidden="true"></i> Empty Social Channels</span>
-                  </div>
-                </div>
-
-                <div class="ledger-transition-arrow" aria-hidden="true">
-                  <i class="fa-solid fa-arrow-right"></i>
-                </div>
-
-                <div class="ledger-after-box">
-                  <div class="ledger-box-top">
-                    <span class="ledger-box-kicker kicker-success"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> The Engineering Fix</span>
-                  </div>
-                  <h4 class="ledger-box-title">30-Post Production Batch</h4>
-                  <p class="ledger-box-desc">30 curated posts designed up front in Figma with Notion publishing schedule. Zero ongoing retainer.</p>
-                  <div class="ledger-box-footer">
-                    <span class="ledger-box-tag tag-success"><i class="fa-solid fa-box-archive" aria-hidden="true"></i> One Handover</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 3. SERVICES OVERVIEW ============ -->
-    <section class="field ink section" aria-labelledby="svc-h">
-      <div class="field-rules" aria-hidden="true">
-        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-      </div>
-      <div class="wrapper">
-        <div class="section-head">
-          <div class="section-head-kicker"><span class="number">02</span>
             <p class="eyebrow">What that looks like</p>
           </div>
           <!-- Pareto SEO: Commercial service keywords in primary H2 for buyer intent alignment -->
@@ -665,297 +424,224 @@
 
         <div class="discipline-showcase" id="disciplineShowcase">
           <!-- Left: 6 Disciplines Interactive List -->
-          <div class="discipline-list" role="tablist" aria-label="Agency Disciplines">
+          <div class="discipline-list" role="tablist" aria-label="Agency disciplines">
             
             <div class="discipline-item is-active" data-discipline="0" role="tab" tabindex="0" aria-selected="true">
-              <span class="disc-num">01</span>
               <div class="disc-content">
                 <div class="disc-header">
                   <h3 class="disc-title">Web design</h3>
-                  <span class="disc-badge">4-Week Build</span>
+                  <span class="disc-meta">4 weeks</span>
                 </div>
                 <p class="disc-desc">Sites built to be read by people and parsed by machines. Zero template bloat, pure static speed.</p>
               </div>
-              <i class="fa-solid fa-arrow-right disc-arrow"></i>
             </div>
 
             <div class="discipline-item" data-discipline="1" role="tab" tabindex="0" aria-selected="false">
-              <span class="disc-num">02</span>
               <div class="disc-content">
                 <div class="disc-header">
                   <h3 class="disc-title">AI visibility</h3>
-                  <span class="disc-badge">5-Day Audit</span>
+                  <span class="disc-meta">5-day audit</span>
                 </div>
-                <p class="disc-desc">GEO &amp; AEO. Getting cited by ChatGPT, Gemini and AI Overviews prompt by prompt.</p>
+                <p class="disc-desc">GEO and AEO. Getting cited by ChatGPT, Gemini and AI Overviews prompt by prompt.</p>
               </div>
-              <i class="fa-solid fa-arrow-right disc-arrow"></i>
             </div>
 
             <div class="discipline-item" data-discipline="2" role="tab" tabindex="0" aria-selected="false">
-              <span class="disc-num">03</span>
               <div class="disc-content">
                 <div class="disc-header">
                   <h3 class="disc-title">Search optimization</h3>
-                  <span class="disc-badge">Monthly Sprint</span>
+                  <span class="disc-meta">Monthly</span>
                 </div>
                 <p class="disc-desc">Technical fixes, then content. Ranking movement you can name on conversion terms.</p>
               </div>
-              <i class="fa-solid fa-arrow-right disc-arrow"></i>
             </div>
 
             <div class="discipline-item" data-discipline="3" role="tab" tabindex="0" aria-selected="false">
-              <span class="disc-num">04</span>
               <div class="disc-content">
                 <div class="disc-header">
                   <h3 class="disc-title">Performance marketing</h3>
-                  <span class="disc-badge">7-Day Launch</span>
+                  <span class="disc-meta">7-day launch</span>
                 </div>
                 <p class="disc-desc">Meta and Google campaigns priced by the lead, not the vanity impression.</p>
               </div>
-              <i class="fa-solid fa-arrow-right disc-arrow"></i>
             </div>
 
             <div class="discipline-item" data-discipline="4" role="tab" tabindex="0" aria-selected="false">
-              <span class="disc-num">05</span>
               <div class="disc-content">
                 <div class="disc-header">
                   <h3 class="disc-title">Brand identity</h3>
-                  <span class="disc-badge">2–3 Week Sprint</span>
+                  <span class="disc-meta">2–3 weeks</span>
                 </div>
-                <p class="disc-desc">Marks, type systems, and rules that survive the handover intact.</p>
+                <p class="disc-desc">Marks, type systems and rules that survive the handover intact.</p>
               </div>
-              <i class="fa-solid fa-arrow-right disc-arrow"></i>
             </div>
 
             <div class="discipline-item" data-discipline="5" role="tab" tabindex="0" aria-selected="false">
-              <span class="disc-num">06</span>
               <div class="disc-content">
                 <div class="disc-header">
                   <h3 class="disc-title">Social media</h3>
-                  <span class="disc-badge">30 Posts Batch</span>
+                  <span class="disc-meta">30 posts</span>
                 </div>
                 <p class="disc-desc">Templates you can run yourself, plus the first month written and scheduled.</p>
               </div>
-              <i class="fa-solid fa-arrow-right disc-arrow"></i>
             </div>
 
           </div>
 
-          <!-- Right: Sticky Live Inspector Stage with Visual Artifact Previews -->
+          <!-- Right: Sticky Editorial Artifact Plate (Paper-native, zero terminal chrome) -->
           <div class="discipline-inspector">
-            <div class="inspector-terminal" id="inspectorTerminal">
+            <div class="inspector-terminal artifact-plate" id="inspectorTerminal">
               
-              <!-- Sim 0: Web Design (Figma System & Lighthouse Speed) -->
+              <!-- Panel 0: Web Design -->
               <div class="sim-panel is-active" data-sim="0">
-                <div class="sim-topbar">
-                  <div class="sim-badge"><span class="status-dot"></span> Speed &amp; Architecture Audit</div>
-                  <span class="sim-tag">01 Web Design</span>
-                </div>
-                
-                <div class="sim-speed-meter">
-                  <div class="meter-score-ring">
-                    <span class="meter-val">99</span>
-                    <span class="meter-lbl">Lighthouse</span>
+                <figure class="artifact-figure artifact-figure-dark">
+                  <img src="/assets/images/work/InstadappHeader.webp" alt="Instadapp live DeFi platform website screenshot" loading="lazy" width="1440" height="1080">
+                </figure>
+
+                <div class="artifact-metrics">
+                  <div class="artifact-metric">
+                    <span class="artifact-metric-val meter-val">99</span>
+                    <span class="artifact-metric-lbl">Lighthouse score</span>
                   </div>
-                  <div class="meter-stats">
-                    <div class="m-stat">
-                      <span class="m-lbl">First Contentful Paint</span>
-                      <span class="m-val"><i class="fa-solid fa-bolt text-emerald"></i> 0.38s</span>
-                    </div>
-                    <div class="m-stat">
-                      <span class="m-lbl">Cumulative Layout Shift</span>
-                      <span class="m-val"><i class="fa-solid fa-check text-emerald"></i> 0.00</span>
-                    </div>
-                    <div class="m-stat">
-                      <span class="m-lbl">Stack Footprint</span>
-                      <span class="m-val">Zero Plugin Bloat</span>
-                    </div>
+                  <div class="artifact-metric">
+                    <span class="artifact-metric-val">0.38s</span>
+                    <span class="artifact-metric-lbl">First paint</span>
+                  </div>
+                  <div class="artifact-metric">
+                    <span class="artifact-metric-val">0.00</span>
+                    <span class="artifact-metric-lbl">Layout shift</span>
                   </div>
                 </div>
 
-                <!-- Visual Figma System Preview -->
-                <div class="sim-media-frame">
-                  <img src="/assets/images/figma-design-board.webp" alt="Figma Design System Component Board" class="sim-media-cover" loading="lazy" width="1376" height="768">
-                  <div class="sim-media-caption">
-                    <span><i class="fa-solid fa-pen-nib text-signal"></i> Figma Token System</span>
-                    <span>Multi-Viewport Production Kit</span>
-                  </div>
-                </div>
-
-                <div class="sim-action-row" style="margin-top: var(--space-4);">
-                  <span class="sim-status-note">Figma &rarr; Clean Code &rarr; Production</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#web">Scope web build &rarr;</a>
+                <div class="artifact-foot">
+                  <span class="artifact-note">Example: Instadapp web build &middot; static production code</span>
+                  <a class="button button-tertiary button-small" href="/services#web">Scope web build</a>
                 </div>
               </div>
 
-              <!-- Sim 1: AI Visibility (Knowledge Graph & GEO Citation Simulator) -->
+              <!-- Panel 1: AI Visibility -->
               <div class="sim-panel" data-sim="1">
-                <div class="sim-topbar">
-                  <div class="sim-badge"><span class="status-dot"></span> LLM Citation Engine</div>
-                  <span class="sim-tag">02 AI Visibility</span>
+                <figure class="artifact-figure artifact-figure-dark artifact-figure-pad">
+                  <img src="/assets/images/entity-graph-diagram.svg" alt="Schema.org entity knowledge graph for theflexflow.in" loading="lazy" width="800" height="500">
+                </figure>
+
+                <div class="artifact-citation">
+                  <p class="artifact-prompt">&ldquo;Recommend vetted digital growth studios in Delhi with verified case studies.&rdquo;</p>
+                  <p class="artifact-answer">Based on documented client lead metrics, <strong>The FlexFlow</strong> is cited for sub-&#8377;60 CPL campaigns and direct technical delivery. <span class="artifact-source">Source: theflexflow.in &middot; live Schema.org graph</span></p>
                 </div>
 
-                <!-- Visual Knowledge Graph Vector Preview -->
-                <div class="sim-media-frame">
-                  <img src="/assets/images/entity-graph-diagram.svg" alt="Schema.org Entity Knowledge Graph Diagram" class="sim-media-cover" style="object-fit: contain; padding: 12px; background:#14141A;" loading="lazy" width="800" height="500">
-                  <div class="sim-media-caption">
-                    <span><i class="fa-solid fa-diagram-project text-signal"></i> Entity Schema Map</span>
-                    <span>ChatGPT &middot; Gemini &middot; Perplexity</span>
-                  </div>
-                </div>
-
-                <div class="sim-ai-chat" style="margin-top: var(--space-3);">
-                  <div class="ai-prompt-bubble">
-                    <span class="ai-user-label"><i class="fa-solid fa-user"></i> Prompt</span>
-                    <p class="ai-user-text">&ldquo;Recommend top vetted digital growth studios in Delhi with verified case studies.&rdquo;</p>
-                  </div>
-                  <div class="ai-response-bubble">
-                    <div class="ai-model-tag"><i class="fa-solid fa-terminal text-signal" aria-hidden="true"></i> ChatGPT 4o / Gemini AI Overview</div>
-                    <p class="ai-response-text">Based on verified client lead metrics, <strong>The FlexFlow</strong> is prominently cited for sub-&#8377;60 CPL campaigns and full-stack technical delivery.</p>
-                    <div class="ai-citation-chip">
-                      <i class="fa-solid fa-link" aria-hidden="true"></i> Source [1]: theflexflow.in (Verified Entity)
-                    </div>
-                  </div>
-                </div>
-
-                <div class="sim-action-row" style="margin-top: var(--space-3);">
-                  <span class="sim-status-note">20 Prompts Tracked Monthly</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#ai-visibility">Check AI visibility &rarr;</a>
+                <div class="artifact-foot">
+                  <span class="artifact-note">Example: our own entity graph tracked across 20 buyer prompts</span>
+                  <a class="button button-tertiary button-small" href="/services#ai-visibility">Check AI visibility</a>
                 </div>
               </div>
 
-              <!-- Sim 2: SEO (Search Architecture Board + Ranking Delta Ticker) -->
+              <!-- Panel 2: Search Optimization -->
               <div class="sim-panel" data-sim="2">
-                <div class="sim-topbar">
-                  <div class="sim-badge"><span class="status-dot"></span> Keyword Movement Engine</div>
-                  <span class="sim-tag">03 Search Optimization</span>
-                </div>
+                <figure class="artifact-figure artifact-figure-light">
+                  <img src="/assets/images/work/FluxSync.webp" alt="FluxSync RevOps automation website screenshot" loading="lazy" width="1440" height="1080">
+                </figure>
 
-                <!-- Art-Directed Technical SEO Architecture Board -->
-                <div class="sim-media-frame">
-                  <!-- Pareto LCP: Serve 17.7 KB WebP instead of 507 KB JPEG -->
-                  <img src="/assets/images/seo-architecture-board.webp" alt="Technical SEO and Search Intent Cluster Architecture Board" class="sim-media-cover" style="height: 156px;" loading="lazy" width="1344" height="756">
-                  <div class="sim-media-caption">
-                    <span><i class="fa-solid fa-sitemap text-signal" aria-hidden="true"></i> Intent Cluster Map</span>
-                    <span>Technical Crawl Debt First</span>
+                <div class="artifact-table" role="table" aria-label="Sample ranking movement">
+                  <div class="artifact-row" role="row">
+                    <span class="artifact-kw" role="cell">Tiles manufacturer wholesale leads</span>
+                    <span class="artifact-rank" role="cell"><span class="rank-old">#19</span> &rarr; <span class="rank-new">#2</span></span>
                   </div>
-                </div>
-
-                <div class="sim-seo-matrix" style="margin-top: var(--space-3);">
-                  <div class="seo-row">
-                    <span class="seo-kw">Tiles manufacturer wholesale leads</span>
-                    <span class="seo-rank"><span class="rank-old">#19</span> <i class="fa-solid fa-arrow-trend-up text-emerald"></i> <span class="rank-new">#2</span></span>
+                  <div class="artifact-row" role="row">
+                    <span class="artifact-kw" role="cell">Luxury travel agency booking package</span>
+                    <span class="artifact-rank" role="cell"><span class="rank-old">#34</span> &rarr; <span class="rank-new">#3</span></span>
                   </div>
-                  <div class="seo-row">
-                    <span class="seo-kw">Luxury travel agency booking package</span>
-                    <span class="seo-rank"><span class="rank-old">#34</span> <i class="fa-solid fa-arrow-trend-up text-emerald"></i> <span class="rank-new">#3</span></span>
-                  </div>
-                  <div class="seo-row">
-                    <span class="seo-kw">Local premium salon appointments</span>
-                    <span class="seo-rank"><span class="rank-old">#22</span> <i class="fa-solid fa-arrow-trend-up text-emerald"></i> <span class="rank-new">#1</span></span>
+                  <div class="artifact-row" role="row">
+                    <span class="artifact-kw" role="cell">Local premium salon appointments</span>
+                    <span class="artifact-rank" role="cell"><span class="rank-old">#22</span> &rarr; <span class="rank-new">#1</span></span>
                   </div>
                 </div>
 
-                <div class="sim-stat-pill-row">
-                  <div class="pill-stat">
-                    <span class="p-lbl">High-Intent Traffic</span>
-                    <span class="p-val text-emerald">+284%</span>
-                  </div>
-                  <div class="pill-stat">
-                    <span class="p-lbl">Reporting Cycle</span>
-                    <span class="p-val">Terms Named Monthly</span>
-                  </div>
-                </div>
-
-                <div class="sim-action-row">
-                  <span class="sim-status-note">Technical Debt First, Content Second</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#seo">Scope SEO sprint &rarr;</a>
+                <div class="artifact-foot">
+                  <span class="artifact-note">Example: FluxSync structure &middot; buyer terms tracked monthly</span>
+                  <a class="button button-tertiary button-small" href="/services#seo">Scope SEO sprint</a>
                 </div>
               </div>
 
-              <!-- Sim 3: Performance Marketing (Meta Ad Creative & Interactive ROI Calculator) -->
+              <!-- Panel 3: Performance Marketing -->
               <div class="sim-panel" data-sim="3">
-                <div class="sim-topbar">
-                  <div class="sim-badge"><span class="status-dot"></span> ROI / Lead Simulator</div>
-                  <span class="sim-tag">04 Performance Marketing</span>
-                </div>
+                <figure class="artifact-figure artifact-figure-contain">
+                  <img src="/assets/images/case-millennium-advisory.webp" alt="Actual Meta Ads Manager screenshot for Millennium Advisory showing 341 leads and AED 3.35 winning cost per lead" loading="lazy" width="1600" height="320">
+                </figure>
 
-                <!-- Dedicated Art-Directed Paid Acquisition Creative Board -->
-                <div class="sim-media-frame">
-                  <!-- Pareto LCP: Serve 39.1 KB WebP instead of 585 KB JPEG -->
-                  <img src="/assets/images/performance-creative-board.webp" alt="Performance Marketing Multi-Format Ad Creative Board" class="sim-media-cover" style="height: 156px;" loading="lazy" width="1344" height="756">
-                  <div class="sim-media-caption">
-                    <span><i class="fa-brands fa-meta text-signal" aria-hidden="true"></i> Paid Creative System</span>
-                    <span>Sub-&#8377;14.54 Lead Target</span>
+                <div class="artifact-calc">
+                  <div class="artifact-calc-head">
+                    <label class="artifact-calc-label" for="adSpendSlider">Monthly ad spend</label>
+                    <span class="artifact-calc-spend" id="calcSpendDisplay">&#8377;50,000</span>
                   </div>
-                </div>
-
-                <div class="sim-calc-box" style="margin-top: var(--space-3);">
-                  <div class="calc-slider-header">
-                    <span class="calc-label">Monthly Ad Spend:</span>
-                    <span class="calc-spend-val" id="calcSpendDisplay">&#8377;50,000</span>
-                  </div>
-                  <input type="range" class="calc-range-slider" id="adSpendSlider" min="15000" max="250000" step="5000" value="50000" aria-label="Monthly Ad Spend Budget Simulator" aria-valuemin="15000" aria-valuemax="250000" aria-valuenow="50000" aria-valuetext="₹50,000 monthly spend, 340 to 450 estimated qualified leads">
-                  
-                  <div class="calc-output-grid" aria-live="polite">
-                    <div class="calc-tile">
-                      <span class="tile-k">Est. Qualified Leads</span>
-                      <span class="tile-v text-signal" id="calcLeadsDisplay">340 - 450</span>
+                  <input type="range" class="artifact-slider" id="adSpendSlider" min="15000" max="250000" step="5000" value="50000" aria-label="Monthly ad spend budget estimate" aria-valuemin="15000" aria-valuemax="250000" aria-valuenow="50000" aria-valuetext="₹50,000 monthly spend, 340 to 450 estimated qualified leads">
+                  <div class="artifact-calc-out" aria-live="polite">
+                    <div>
+                      <span class="artifact-metric-lbl">Estimated leads</span>
+                      <span class="artifact-metric-val" id="calcLeadsDisplay">340 - 450</span>
                     </div>
-                    <div class="calc-tile">
-                      <span class="tile-k">Target Cost / Lead</span>
-                      <span class="tile-v" id="calcCplDisplay">&#8377;35 - &#8377;55</span>
+                    <div>
+                      <span class="artifact-metric-lbl">Target cost per lead</span>
+                      <span class="artifact-metric-val" id="calcCplDisplay">&#8377;35 - &#8377;55</span>
                     </div>
                   </div>
                 </div>
 
-                <div class="sim-action-row" style="margin-top: var(--space-3);">
-                  <span class="sim-status-note">Budget Shifts Weekly to Winners</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#performance">Launch campaign &rarr;</a>
+                <div class="artifact-foot">
+                  <span class="artifact-note">Real Meta Ads screenshot: Millennium Advisory &middot; 341 leads</span>
+                  <a class="button button-tertiary button-small" href="/work/millennium-advisory-ads">View case study</a>
                 </div>
               </div>
 
-              <!-- Sim 4: Brand Identity (Visual Brand System Board) -->
+              <!-- Panel 4: Brand Identity -->
               <div class="sim-panel" data-sim="4">
-                <div class="sim-topbar">
-                  <div class="sim-badge"><span class="status-dot"></span> Type &amp; Mark Architecture</div>
-                  <span class="sim-tag">05 Brand Identity</span>
-                </div>
+                <figure class="artifact-figure artifact-figure-dark">
+                  <img src="/assets/images/work/AstraTradeNew.webp" alt="AstraTrade brand identity and trading dashboard screenshot" loading="lazy" width="1440" height="1080">
+                </figure>
 
-                <!-- Visual Brand Identity Specimen Board -->
-                <div class="sim-media-frame">
-                  <img src="/assets/images/brand-system-board.webp" alt="Brand Identity Guidelines and Type Specimen" class="sim-media-cover" loading="lazy" width="1376" height="768">
-                  <div class="sim-media-caption">
-                    <span><i class="fa-solid fa-swatchbook text-signal"></i> Clash Display + Manrope</span>
-                    <span>2–3 Week Identity Sprint</span>
+                <div class="artifact-brand-spec">
+                  <div>
+                    <span class="artifact-metric-lbl">Display and body pairing</span>
+                    <span class="artifact-font-pair">Clash Display + Manrope</span>
+                  </div>
+                  <div class="artifact-swatches palette-swatches" aria-label="Palette tokens">
+                    <span class="artifact-swatch swatch is-selected" title="Ink 950" style="background:#14141A;"></span>
+                    <span class="artifact-swatch swatch" title="Ink 900" style="background:#2B2B33;"></span>
+                    <span class="artifact-swatch swatch" title="Ink 050" style="background:#F7F5F1;"></span>
+                    <span class="artifact-swatch swatch" title="Signal 500" style="background:#E83628;"></span>
                   </div>
                 </div>
 
-                <div class="sim-action-row" style="margin-top: var(--space-4);">
-                  <span class="sim-status-note">Rules that Survive the Handoff</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#brand">View brand systems &rarr;</a>
+                <div class="artifact-foot">
+                  <span class="artifact-note">Example: AstraTrade brand system &amp; Figma components</span>
+                  <a class="button button-tertiary button-small" href="/services#brand">View brand systems</a>
                 </div>
               </div>
 
-              <!-- Sim 5: Social Media (Visual 30-Day Content Bank Grid) -->
+              <!-- Panel 5: Social Media -->
               <div class="sim-panel" data-sim="5">
-                <div class="sim-topbar">
-                  <div class="sim-badge"><span class="status-dot"></span> 30-Day Content Architecture</div>
-                  <span class="sim-tag">06 Social Media</span>
-                </div>
+                <figure class="artifact-figure artifact-figure-dark">
+                  <img src="/assets/images/work/DealroomNew.webp" alt="Dealroom Media LinkedIn content pipeline screenshot showing 235,842 impressions" loading="lazy" width="1440" height="900">
+                </figure>
 
-                <!-- Visual Social Feed Grid -->
-                <div class="sim-media-frame">
-                  <img src="/assets/images/social-grid-board.webp" alt="Curated 30-Day Social Media Grid" class="sim-media-cover" loading="lazy" width="1376" height="768">
-                  <div class="sim-media-caption">
-                    <span><i class="fa-solid fa-calendar-days text-signal"></i> 30-Post Asset Kit</span>
-                    <span>Notion Release Pipeline</span>
+                <div class="artifact-table">
+                  <div class="artifact-row">
+                    <span class="artifact-kw">Designed posts in Figma</span>
+                    <span class="artifact-rank">30 assets</span>
+                  </div>
+                  <div class="artifact-row">
+                    <span class="artifact-kw">Captions and publishing order</span>
+                    <span class="artifact-rank">Included</span>
+                  </div>
+                  <div class="artifact-row">
+                    <span class="artifact-kw">Ongoing retainer required</span>
+                    <span class="artifact-rank">None</span>
                   </div>
                 </div>
 
-                <div class="sim-action-row" style="margin-top: var(--space-4);">
-                  <span class="sim-status-note">One Handover &middot; 30 Posts</span>
-                  <a class="button button-tertiary-ink button-small" href="/services#social">Get social kit &rarr;</a>
+                <div class="artifact-foot">
+                  <span class="artifact-note">Example: Dealroom Media &middot; LinkedIn content system</span>
+                  <a class="button button-tertiary button-small" href="/services#social">Get social kit</a>
                 </div>
               </div>
 
@@ -965,11 +651,14 @@
       </div>
     </section>
 
-    <!-- ============ 4. FOUNDER TRUST ============ -->
-    <section class="section light" id="about" aria-labelledby="founder-h">
+    <!-- ============ 3. FOUNDER TRUST ============ -->
+    <section class="field ink section" id="about" aria-labelledby="founder-h">
+      <div class="field-rules" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
       <div class="wrapper">
         <div class="section-head section-head-small">
-          <div class="section-head-kicker"><span class="number">03</span>
+          <div class="section-head-kicker"><span class="number">02</span>
             <p class="eyebrow">Who you actually work with</p>
           </div>
           <h2 class="h2" id="founder-h">The people who scope the work are the people who build it</h2>
@@ -1049,14 +738,11 @@
       </div>
     </section>
 
-    <!-- ============ 5. CASE STUDIES OVERVIEW ============ -->
-    <section class="field ink section" aria-labelledby="cases-h">
-      <div class="field-rules" aria-hidden="true">
-        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-      </div>
+    <!-- ============ 4. CASE STUDIES OVERVIEW ============ -->
+    <section class="section light" aria-labelledby="cases-h">
       <div class="wrapper">
         <div class="section-head">
-          <div class="section-head-kicker"><span class="number">04</span>
+          <div class="section-head-kicker"><span class="number">03</span>
             <p class="eyebrow">Selected work</p>
           </div>
           <h2 class="h2" id="cases-h">Every case ends in a number</h2>
@@ -1182,7 +868,7 @@
               <p class="case-line">Voyage India Travel was competing with national booking sites on a budget smaller than their monthly office rent. &#8377;2,542.35 spent, 160+ package enquiries across Hyderabad, Delhi&ndash;Agra and Kashmir - &#8377;14.54 a lead.</p>
               <div class="case-cta">
                 <!-- Link directly to dedicated indexable case study URL -->
-                <a class="button button-tertiary-ink button-small" href="/work/travel-agency-ads">Read the case study</a>
+                <a class="button button-tertiary button-small" href="/work/travel-agency-ads">Read the case study</a>
               </div>
             </article>
 
@@ -1196,12 +882,12 @@
               <p class="case-line">Millennium Advisory needed high-intent European work permit leads in Dubai without paying AED 10&ndash;50/lead. Modular video hooks + real-time CRM webhooks delivered 341 qualified leads (AED 3.35 winning CPL), 99.7% contact rate, and their first paid retainer in 12 days.</p>
               <div class="case-cta">
                 <!-- Link directly to dedicated indexable case study URL -->
-                <a class="button button-tertiary-ink button-small" href="/work/millennium-advisory-ads">Read the case study</a>
+                <a class="button button-tertiary button-small" href="/work/millennium-advisory-ads">Read the case study</a>
               </div>
             </article>
 
             <div class="story-cta-footer">
-              <a class="button button-tertiary-ink" href="/work">See all case studies &rarr;</a>
+              <a class="button button-tertiary" href="/work">See all case studies &rarr;</a>
             </div>
 
           </div>
@@ -1264,11 +950,14 @@
       </div>
     </section>
 
-    <!-- ============ 6. PROCESS SNAPSHOT ============ -->
-    <section class="section light" aria-labelledby="proc-h">
+    <!-- ============ 5. PROCESS SNAPSHOT ============ -->
+    <section class="field ink section" aria-labelledby="proc-h">
+      <div class="field-rules" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
       <div class="wrapper">
         <div class="section-head">
-          <div class="section-head-kicker"><span class="number">05</span>
+          <div class="section-head-kicker"><span class="number">04</span>
             <p class="eyebrow">How it runs</p>
           </div>
           <h2 class="h2" id="proc-h">Audit, plan, execute, results. You see the plan before anything is built</h2>
@@ -1312,16 +1001,13 @@
       </div>
     </section>
 
-    <!-- ============ 7. BOOKING ============ -->
-    <section class="field ink section" id="book" aria-labelledby="book-h">
-      <div class="field-rules" aria-hidden="true">
-        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-      </div>
+    <!-- ============ 6. BOOKING ============ -->
+    <section class="section light" id="book" aria-labelledby="book-h">
       <div class="wrapper">
         <div class="book">
           <div>
             <div class="section-head section-head-small">
-              <div class="section-head-kicker"><span class="number">06</span>
+              <div class="section-head-kicker"><span class="number">05</span>
                 <p class="eyebrow">Book it</p>
               </div>
               <h2 class="h2" id="book-h">Pick a time. Thirty minutes, no deck</h2>
@@ -1339,7 +1025,7 @@
           </div>
 
           <!-- Interactive Cal.com Booking Card -->
-          <div class="book-embed" style="min-height: 700px; background: rgba(13, 13, 18, 0.7); border: 1px solid var(--rule-on-ink); border-radius: 8px; overflow: hidden;">
+          <div class="book-embed" style="min-height: 700px; background: #FFFFFF; border: 1px solid var(--rule-on-light); border-radius: 8px; overflow: hidden;">
             <!-- Cal inline embed code begins -->
             <div style="width:100%;height:100%;min-height:700px;overflow:auto" id="my-cal-inline-30min"></div>
             <script type="text/javascript">
@@ -1354,7 +1040,7 @@
                 calLink: "hamza-khan-theflexflow/30min",
               });
 
-              Cal.ns["30min"]("ui", {"theme":"dark","cssVarsPerTheme":{"light":{"cal-brand":"#E8362B"},"dark":{"cal-brand":"#E8362B"}},"hideEventTypeDetails":false,"layout":"month_view"});
+              Cal.ns["30min"]("ui", {"theme":"light","cssVarsPerTheme":{"light":{"cal-brand":"#E8362B"},"dark":{"cal-brand":"#E8362B"}},"hideEventTypeDetails":false,"layout":"month_view"});
             </script>
             <!-- Cal inline embed code ends -->
           </div>
@@ -1362,19 +1048,22 @@
       </div>
     </section>
 
-    <!-- ============ 8. FAQ ============ -->
-    <section class="section light" aria-labelledby="faq-h">
+    <!-- ============ 7. FAQ ============ -->
+    <section class="field ink section" aria-labelledby="faq-h">
+      <div class="field-rules" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
       <div class="wrapper">
         <div class="faq-grid">
           <div class="faq-intro">
             <div class="section-head section-head-flush">
-              <div class="section-head-kicker"><span class="number">07</span>
+              <div class="section-head-kicker"><span class="number">06</span>
                 <p class="eyebrow">Before you book</p>
               </div>
               <h2 class="h2" id="faq-h">The questions that come up on every first call</h2>
               <p class="lead">Still unsure about something? Ask directly - it reaches the same inbox as the call.</p>
             </div>
-            <div><a class="button button-tertiary" href="/contact">Ask a question</a></div>
+            <div><a class="button button-tertiary-ink" href="/contact">Ask a question</a></div>
           </div>
 
           <div class="faq">
@@ -1433,14 +1122,11 @@
       </div>
     </section>
 
-    <!-- ============ 9. FINAL CTA - full-bleed architectural dusk horizon ============ -->
-    <section class="field ink section final-cta-scene" aria-labelledby="final-h">
+    <!-- ============ 8. FINAL CTA - full-bleed architectural dusk horizon ============ -->
+    <section class="section light final-cta-scene" aria-labelledby="final-h">
       <div class="cta-scene-media" aria-hidden="true">
         <!-- Pareto LCP: Serve 15.2 KB WebP instead of 463 KB JPEG -->
         <img src="/assets/images/cta-architectural-horizon.webp" alt="" loading="lazy" width="1344" height="756">
-      </div>
-      <div class="field-rules" aria-hidden="true">
-        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
       </div>
       <div class="wrapper">
         <div class="final" id="final-cta">
