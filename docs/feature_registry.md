@@ -19,8 +19,8 @@
 ## 2. Interactive Spells & Micro-interactions
 - **FEAT-004: Wispr Flow Case Showcase**
   - *Location*: [`index.html#L1070-L1220`](file:///f:/Projects/FlexFlow/agency-portfolio/index.html), [`assets/js/main.js#L328-L410`](file:///f:/Projects/FlexFlow/agency-portfolio/assets/js/main.js)
-  - *Description*: Sticky visual preview stage synced via scroll-spy with high-converting client case studies (Slide 0: Voyage India Travel, Slide 1: Zara Salon & Spa).
-  - *Status*: Active (ABC Tile removed; Voyage India promoted to lead active slide)
+  - *Description*: Sticky visual preview stage synced via scroll-spy with high-converting client case studies (Slide 0: Voyage India Travel, Slide 1: Millennium Advisory Dubai).
+  - *Status*: Active (Zara Salon replaced by Millennium Advisory — AED 3.35 winning CPL)
 
 - **FEAT-005: Interactive Hero Site Scanner**
   - *Location*: [`index.html`](file:///f:/Projects/FlexFlow/agency-portfolio/index.html), [`assets/js/main.js#L1450-L1650`](file:///f:/Projects/FlexFlow/agency-portfolio/assets/js/main.js), [`api/ai-scan.js`](file:///f:/Projects/FlexFlow/agency-portfolio/api/ai-scan.js)
@@ -41,7 +41,7 @@
 - **FEAT-008: Case Study Content**
   - *Location*: [`index.html`](file:///f:/Projects/FlexFlow/agency-portfolio/index.html), [`work.html`](file:///f:/Projects/FlexFlow/agency-portfolio/work.html)
   - *Description*: Synchronized visual cards and metrics for client case studies.
-  - *Status*: Active (ABC Tile completely purged from site; Voyage India and Zara Salon active)
+  - *Status*: Active (Voyage India Travel and Millennium Advisory Dubai active; Zara Salon removed with 301 redirect)
 
 - **FEAT-009: Work Portfolio Index & Category Filtering**
   - *Location*: [`work.html#L700-L830`](file:///f:/Projects/FlexFlow/agency-portfolio/work.html), [`assets/js/main.js#L1030-L1110`](file:///f:/Projects/FlexFlow/agency-portfolio/assets/js/main.js)

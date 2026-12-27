@@ -8,7 +8,7 @@ flowchart TD
 
     %% Journey 1: Homepage Evaluation
     DISCOVER -->|Scans Value Prop| HOME_HERO["Hero Value Prop & Interactive Audit Scanner"]
-    HOME_HERO --> SHOWCASE["Wispr Flow Case Showcase (Voyage India & Zara Spa)"]
+    HOME_HERO --> SHOWCASE["Wispr Flow Case Showcase (Voyage India & Millennium Advisory Dubai)"]
     SHOWCASE --> PROOF["Inspect Proof Metrics & Cost Per Lead"]
     PROOF --> BOOK_CALL["Book Sprint via Cal.com Embed"]
 

@@ -53,7 +53,7 @@ The FlexFlow eliminates intermediary layers. The two founders directly scope the
 ## Verified Portfolio Track Record
 
 - [Voyage India Travel](https://theflexflow.in/work/travel-agency-ads): Direct-to-WhatsApp holiday booking campaign generating 160+ qualified holiday package inquiries at ₹14.54 CPL on ₹2,542.35 total spend across Kashmir, Delhi-Agra, and Hyderabad circuits.
-- [Zara Salon & Spa](https://theflexflow.in/work/salon-ads): Hyperlocal 5km South Delhi geofenced paid social campaign reaching 1.08M+ impressions at ₹2.35 CPM with 28+ direct high-ticket booking inquiries at ₹45.00 per lead.
+- [Millennium Advisory](https://theflexflow.in/work/millennium-advisory-ads): Dubai, UAE immigration & work permit Meta Ads + CRM webhook sprint generating 341 qualified leads on AED 1,523.27 total spend (AED 3.35 winning ad set CPL, 80% below UAE peer cost), 99.7% sales contact rate, and 15 qualified assessments + first paid retainer within 12 days.
 - [Polynomial Protocol](https://theflexflow.in/work#polynomial): L2 decentralized perpetuals platform. Shipped live in 14 days, resulting in 4x deposit growth in 60 days and sub-90s user onboarding.
 - [Post Bridge](https://theflexflow.in/work#post-bridge): Social scheduling SaaS. Redesigned onboarding and feature demonstration, increasing free trial sign-ups 3x with a +38% rise in trial-to-paid retention.
 - [SuperX](https://theflexflow.in/work#superx): X creator tool. Shipped visual redesign, doubling trial conversion rates with 250,000+ launch impressions.
