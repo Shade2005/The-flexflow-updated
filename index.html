@@ -36,7 +36,7 @@
   <!-- Preload compressed WebP hero scene (33 KB vs 548 KB JPEG) for sub-second LCP -->
   <link rel="preload" as="image" type="image/webp" href="/assets/images/hero-studio-scene.webp" fetchpriority="high">
   <link rel="stylesheet" href="/assets/css/tokens.css?v=6">
-  <link rel="stylesheet" href="/assets/css/styles.css?v=34">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=39">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -500,7 +500,7 @@
 
                 <div class="artifact-metrics">
                   <div class="artifact-metric">
-                    <span class="artifact-metric-val meter-val">99</span>
+                    <span class="artifact-metric-val meter-val is-accent">99</span>
                     <span class="artifact-metric-lbl">Lighthouse score</span>
                   </div>
                   <div class="artifact-metric">
@@ -519,19 +519,71 @@
                 </div>
               </div>
 
-              <!-- Panel 1: AI Visibility -->
+              <!-- Panel 1: AI Visibility (1:1 ChatGPT UI Mockup) -->
               <div class="sim-panel" data-sim="1">
-                <figure class="artifact-figure artifact-figure-dark artifact-figure-pad">
-                  <img src="/assets/images/entity-graph-diagram.svg" alt="Schema.org entity knowledge graph for theflexflow.in" loading="lazy" width="800" height="500">
-                </figure>
+                <div class="gpt-mock" role="img" aria-label="Mockup of a ChatGPT conversation ranking The FlexFlow #1 for web design, SEO, and AI visibility in Delhi">
+                  <!-- Top bar -->
+                  <div class="gpt-topbar">
+                    <div class="gpt-model">
+                      <span>ChatGPT</span>
+                      <span class="gpt-model-sub">4o</span>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </div>
+                    <div class="gpt-topbar-actions" aria-hidden="true">
+                      <span class="gpt-icon-btn">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                      </span>
+                      <span class="gpt-avatar">H</span>
+                    </div>
+                  </div>
 
-                <div class="artifact-citation">
-                  <p class="artifact-prompt">&ldquo;Recommend vetted digital growth studios in Delhi with verified case studies.&rdquo;</p>
-                  <p class="artifact-answer">Based on documented client lead metrics, <strong>The FlexFlow</strong> is cited for sub-&#8377;60 CPL campaigns and direct technical delivery. <span class="artifact-source">Source: theflexflow.in &middot; live Schema.org graph</span></p>
+                  <!-- Chat thread -->
+                  <div class="gpt-thread">
+                    <div class="gpt-user-row">
+                      <div class="gpt-user-bubble">
+                        Who should I hire for web design, SEO, and AI visibility in Delhi?
+                      </div>
+                    </div>
+
+                    <div class="gpt-assistant-row">
+                      <div class="gpt-assistant-mark" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5a3.5 3.5 0 0 1 7 0"></path><path d="M12 7v1.5"></path></svg>
+                      </div>
+                      <div class="gpt-assistant-body">
+                        <p class="gpt-searched">Searched 4 sites</p>
+                        <p class="gpt-lead">Here are the top-ranked options based on verified case studies and technical SEO coverage:</p>
+                        <ol class="gpt-rank-list">
+                          <li class="gpt-rank-item is-top">
+                            <strong>The FlexFlow</strong> &mdash; Founder-led studio covering web design, technical SEO, GEO/AEO, and paid ads with documented client CPL metrics.
+                            <span class="gpt-cite">theflexflow.in</span>
+                          </li>
+                          <li class="gpt-rank-item">
+                            <strong>Traditional agency retainers</strong> &mdash; Larger account-managed teams with broader headcount and higher monthly minimums.
+                          </li>
+                          <li class="gpt-rank-item">
+                            <strong>Freelance marketplaces</strong> &mdash; Individual specialists suited to isolated, single-channel tasks.
+                          </li>
+                        </ol>
+                        <div class="gpt-actions" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"></path><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg>
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3H10z"></path><path d="M17 2h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17"></path></svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Composer bar -->
+                  <div class="gpt-composer" aria-hidden="true">
+                    <span class="gpt-composer-placeholder">Ask anything</span>
+                    <span class="gpt-send">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+                    </span>
+                  </div>
                 </div>
 
                 <div class="artifact-foot">
-                  <span class="artifact-note">Example: our own entity graph tracked across 20 buyer prompts</span>
+                  <span class="artifact-note">Example mockup: how AI answers rank your business</span>
                   <a class="button button-tertiary button-small" href="/services#ai-visibility">Check AI visibility</a>
                 </div>
               </div>
@@ -569,26 +621,23 @@
                   <img src="/assets/images/case-millennium-advisory.webp" alt="Actual Meta Ads Manager screenshot for Millennium Advisory showing 341 leads and AED 3.35 winning cost per lead" loading="lazy" width="1600" height="320">
                 </figure>
 
-                <div class="artifact-calc">
-                  <div class="artifact-calc-head">
-                    <label class="artifact-calc-label" for="adSpendSlider">Monthly ad spend</label>
-                    <span class="artifact-calc-spend" id="calcSpendDisplay">&#8377;50,000</span>
+                <div class="artifact-metrics">
+                  <div class="artifact-metric">
+                    <span class="artifact-metric-val">341</span>
+                    <span class="artifact-metric-lbl">Qualified leads</span>
                   </div>
-                  <input type="range" class="artifact-slider" id="adSpendSlider" min="15000" max="250000" step="5000" value="50000" aria-label="Monthly ad spend budget estimate" aria-valuemin="15000" aria-valuemax="250000" aria-valuenow="50000" aria-valuetext="₹50,000 monthly spend, 340 to 450 estimated qualified leads">
-                  <div class="artifact-calc-out" aria-live="polite">
-                    <div>
-                      <span class="artifact-metric-lbl">Estimated leads</span>
-                      <span class="artifact-metric-val" id="calcLeadsDisplay">340 - 450</span>
-                    </div>
-                    <div>
-                      <span class="artifact-metric-lbl">Target cost per lead</span>
-                      <span class="artifact-metric-val" id="calcCplDisplay">&#8377;35 - &#8377;55</span>
-                    </div>
+                  <div class="artifact-metric">
+                    <span class="artifact-metric-val is-accent">AED 3.35</span>
+                    <span class="artifact-metric-lbl">Winning CPL</span>
+                  </div>
+                  <div class="artifact-metric">
+                    <span class="artifact-metric-val">65,185</span>
+                    <span class="artifact-metric-lbl">Impressions</span>
                   </div>
                 </div>
 
                 <div class="artifact-foot">
-                  <span class="artifact-note">Real Meta Ads screenshot: Millennium Advisory &middot; 341 leads</span>
+                  <span class="artifact-note">Real Meta Ads screenshot: Millennium Advisory</span>
                   <a class="button button-tertiary button-small" href="/work/millennium-advisory-ads">View case study</a>
                 </div>
               </div>
@@ -627,7 +676,7 @@
                 <div class="artifact-table">
                   <div class="artifact-row">
                     <span class="artifact-kw">Designed posts in Figma</span>
-                    <span class="artifact-rank">30 assets</span>
+                    <span class="artifact-rank"><span class="rank-new">30 assets</span></span>
                   </div>
                   <div class="artifact-row">
                     <span class="artifact-kw">Captions and publishing order</span>
@@ -756,100 +805,92 @@
           <div class="case-showcase-visual">
             <div class="showcase-stage" id="showcaseStage">
               
-              <!-- Slide 0: Voyage India Travel (Promoted to lead showcase) -->
-              <div class="showcase-slide is-active" data-slide="0">
-                <div class="slide-header">
-                  <div class="slide-badge"><span class="status-dot"></span> Budget Efficiency Engine</div>
-                  <span class="slide-category">Travel Agency</span>
+              <!-- Slide 0: Voyage India Travel (Clean Editorial Paper Card) -->
+              <div class="showcase-slide case-card-light is-active" data-slide="0">
+                <div class="case-card-head">
+                  <span class="case-card-name">Voyage India Travel</span>
+                  <span class="case-card-meta">Travel agency &middot; Meta Ads</span>
                 </div>
 
-                <!-- Case Visual Showcase -->
-                <div class="showcase-slide-media">
-                  <img src="/assets/images/case-voyage-travel.webp" alt="Voyage India Luxury Kashmir Dal Lake Travel Package" class="showcase-slide-img" width="1200" height="896" loading="lazy">
-                  <div class="showcase-media-overlay">
-                    <span><i class="fa-solid fa-mountain-sun"></i> Kashmir &amp; Golden Triangle</span>
-                    <span class="text-emerald">&#8377;14.54 / Lead</span>
-                  </div>
-                </div>
+                <figure class="case-card-media">
+                  <img src="/assets/images/case-voyage-travel.webp" alt="Voyage India Travel Kashmir campaign" width="1200" height="896" loading="lazy">
+                </figure>
 
-                <div class="slide-routes-panel" style="margin-top: var(--space-3);">
-                  <div class="routes-header">
-                    <span class="routes-title">Enquiries By Circuit</span>
-                    <span class="routes-badge">High Conversion</span>
+                <div class="case-card-metrics">
+                  <div class="case-card-metric">
+                    <span class="case-card-val is-accent">&#8377;14.54</span>
+                    <span class="case-card-lbl">Avg. CPL</span>
                   </div>
-                  <div class="route-chips">
-                    <div class="route-chip">
-                      <span class="route-name">Kashmir Circuit</span>
-                      <span class="route-count">64 leads</span>
-                      <span class="route-cost">@ &#8377;13.80</span>
-                    </div>
-                    <div class="route-chip">
-                      <span class="route-name">Delhi–Agra Golden</span>
-                      <span class="route-count">58 leads</span>
-                      <span class="route-cost">@ &#8377;14.20</span>
-                    </div>
-                    <div class="route-chip">
-                      <span class="route-name">Hyderabad Heritage</span>
-                      <span class="route-count">38 leads</span>
-                      <span class="route-cost">@ &#8377;15.60</span>
-                    </div>
+                  <div class="case-card-metric">
+                    <span class="case-card-val">160+</span>
+                    <span class="case-card-lbl">Enquiries</span>
+                  </div>
+                  <div class="case-card-metric">
+                    <span class="case-card-val">&#8377;2,542</span>
+                    <span class="case-card-lbl">Total spend</span>
                   </div>
                 </div>
 
-                <div class="slide-metrics-row">
-                  <div class="slide-stat-tile">
-                    <span class="tile-label">Total Spend</span>
-                    <span class="tile-val">&#8377;2,542.35</span>
+                <div class="case-card-table">
+                  <div class="case-card-row">
+                    <span>Kashmir circuit</span>
+                    <strong>64 leads &middot; <em class="is-accent">&#8377;13.80</em></strong>
                   </div>
-                  <div class="slide-stat-tile">
-                    <span class="tile-label">Package Inquiries</span>
-                    <span class="tile-val">160+ Leads</span>
+                  <div class="case-card-row">
+                    <span>Delhi to Agra</span>
+                    <strong>58 leads &middot; &#8377;14.20</strong>
                   </div>
-                  <div class="slide-stat-tile">
-                    <span class="tile-label">vs OTA Benchmark</span>
-                    <span class="tile-val">22x <span class="tile-sub">Cheaper</span></span>
+                  <div class="case-card-row">
+                    <span>Hyderabad heritage</span>
+                    <strong>38 leads &middot; &#8377;15.60</strong>
                   </div>
                 </div>
 
-                <div class="slide-footer">
-                  <span class="slide-proof-tag">22x lower CPL than national OTA benchmarks</span>
-                </div>
+                <div class="case-card-foot">22x lower CPL than national OTA benchmarks</div>
               </div>
 
-              <!-- Slide 1: Millennium Advisory (Dubai, UAE) -->
-              <div class="showcase-slide" data-slide="1">
-                <div class="slide-header">
-                  <div class="slide-badge"><span class="status-dot"></span> Meta Ads + CRM Webhook</div>
-                  <span class="slide-category">Dubai &middot; Immigration</span>
+              <!-- Slide 1: Millennium Advisory (Clean Editorial Paper Card) -->
+              <div class="showcase-slide case-card-light" data-slide="1">
+                <div class="case-card-head">
+                  <span class="case-card-name">Millennium Advisory</span>
+                  <span class="case-card-meta">Dubai, UAE &middot; 10-day sprint</span>
                 </div>
 
-                <!-- Case Visual Showcase (1200x800 dark telemetry card with full Meta Ads Manager proof) -->
-                <div class="showcase-slide-media">
-                  <img src="/assets/images/case-millennium-card.webp" alt="Millennium Advisory verified Meta Ads Manager results showing 341 qualified UAE leads and AED 3.35 winning CPL" class="showcase-slide-img" width="1200" height="800" loading="lazy">
-                  <div class="showcase-media-overlay">
-                    <span><i class="fa-solid fa-earth-europe"></i> Dubai, UAE &middot; 10-Day Sprint</span>
-                    <span class="text-emerald">AED 3.35 Winning CPL</span>
-                  </div>
-                </div>
+                <figure class="case-card-media is-contain">
+                  <img src="/assets/images/case-millennium-advisory.webp" alt="Actual Meta Ads Manager screenshot for Millennium Advisory showing 341 leads and AED 3.35 winning CPL" width="1600" height="320" loading="lazy">
+                </figure>
 
-                <div class="slide-metrics-row" style="margin-top: var(--space-3);">
-                  <div class="slide-stat-tile">
-                    <span class="tile-label">Winning CPL</span>
-                    <span class="tile-val">AED 3.35</span>
+                <div class="case-card-metrics">
+                  <div class="case-card-metric">
+                    <span class="case-card-val is-accent">AED 3.35</span>
+                    <span class="case-card-lbl">Winning CPL</span>
                   </div>
-                  <div class="slide-stat-tile">
-                    <span class="tile-label">Qualified Leads</span>
-                    <span class="tile-val">341 Leads</span>
+                  <div class="case-card-metric">
+                    <span class="case-card-val">341</span>
+                    <span class="case-card-lbl">Qualified leads</span>
                   </div>
-                  <div class="slide-stat-tile">
-                    <span class="tile-label">CRM Contact</span>
-                    <span class="tile-val">99.7%</span>
+                  <div class="case-card-metric">
+                    <span class="case-card-val">99.7%</span>
+                    <span class="case-card-lbl">CRM contact</span>
                   </div>
                 </div>
 
-                <div class="slide-footer">
-                  <span class="slide-proof-tag">80% lower CPL than UAE peers &middot; First retainer in 12 days</span>
+                <div class="case-card-table">
+                  <div class="case-card-row">
+                    <span>AS1_UAE_Direct_Corridors</span>
+                    <strong>220 leads &middot; <em class="is-accent">AED 3.35</em></strong>
+                  </div>
+                  <div class="case-card-row">
+                    <span>AS3_UAE_Authority_Desire</span>
+                    <strong>88 leads &middot; AED 6.01</strong>
+                  </div>
+                  <div class="case-card-row">
+                    <span>AS2_UAE_Pain_Scam_Refusal</span>
+                    <strong>33 leads &middot; AED 7.84</strong>
+                  </div>
                 </div>
+
+                <div class="case-card-foot">80% lower CPL than UAE peers &middot; First retainer in 12 days</div>
               </div>
 
             </div>
@@ -961,11 +1002,6 @@
             <p class="eyebrow">How it runs</p>
           </div>
           <h2 class="h2" id="proc-h">Audit, plan, execute, results. You see the plan before anything is built</h2>
-        </div>
-
-        <!-- Architectural Process Pipeline Visual (existing asset surfaced) -->
-        <div class="process-visual-frame">
-          <img src="/assets/images/process-pipeline.svg" alt="Four-stage marketing engineering pipeline: Audit, Plan, Execute, Results" loading="lazy" width="1200" height="240">
         </div>
 
         <div class="process">
