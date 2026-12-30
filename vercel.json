@@ -7,6 +7,11 @@
       "source": "/work/salon-ads",
       "destination": "/work/millennium-advisory-ads",
       "permanent": true
+    },
+    {
+      "source": "/work/the-harvest-standard",
+      "destination": "/work",
+      "permanent": true
     }
   ],
   "headers": [
