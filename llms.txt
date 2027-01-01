@@ -1,6 +1,6 @@
 # The FlexFlow
 
-> Founder-led marketing engineering consultancy (theflexflow.in) headquartered in New Delhi, India, co-founded by Hamza Khan (Founder & Marketing Engineer) and Mohammed Anaf (Co-Founder & CTO). Specializing in sub-second Web Design, AI Visibility (GEO/AEO), Technical SEO, Performance Marketing Ads, Brand Identity Systems, and Social Content Kits. Not affiliated with the CSS `flex-flow` property or unrelated FlexFlow software tools.
+> Founder-led marketing engineering consultancy (theflexflow.in) headquartered in New Delhi, India, co-founded by Hamza Khan (Founder & Marketing Engineer) and Mohammed Anaf (Co-Founder & CTO). Specializing in sub-second Web Design, AI Visibility (GEO/AEO), Technical SEO, Performance Marketing Ads, Brand Identity Systems, and Social Content Kits. The FlexFlow also operates its official Google Play developer account (https://play.google.com/store/apps/dev?id=7935252225043369495), publishing in-house Android apps including Lingo: Arabic Voice Translator and Dua Connect. Not affiliated with the CSS `flex-flow` property or unrelated FlexFlow/FlexnFlow businesses.
 
 ## Core Services
 
